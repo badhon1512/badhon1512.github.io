@@ -21,6 +21,7 @@
   "@type": "Person",
   "name": "Md Badhon Miah",
   "url": "https://badhon1512.github.io/",
+  "image": "https://badhon1512.github.io/assets/badhon-miah.jpg",
   "jobTitle": "AI Researcher",
   "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Würzburg" },
   "alumniOf": [
@@ -34,190 +35,368 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top">
-  <a class="brand" href="#home">Badhon Miah</a>
-  <nav aria-label="Main">
-    <a href="#publications">Publications</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
 <main id="main">
 
-<section class="hero" id="home">
+<div class="hero">
+  <div class="lead">
+  <header>
+    <nav aria-label="Main">
+      <a href="#news">News</a>
+      <a href="#publications">Papers</a>
+      <a href="#agents">Agents</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
   <div class="intro">
+    <div class="photo"><img src="assets/badhon-miah.jpg" width="460" height="460" alt="Portrait of Md Badhon Miah"></div>
     <h1>Md Badhon Miah</h1>
-    <p class="role">AI researcher, University of Würzburg</p>
-    <p>I work on post-training open-source European foundation models in the <a href="https://www.soofi.info">SOOFI</a> project: making them multilingual, extending them to new languages, and giving them agentic abilities.</p>
-    <p>Before that I taught vision-language models to write structured chest X-ray reports, and built and evaluated multilingual LLM systems at SoundHound AI.</p>
-    <div class="actions">
+    <p class="role">AI Researcher, University of Würzburg</p>
+    <p>I help language models work across languages. In the <a href="https://www.soofi.info">SOOFI</a> project at CAIDAS, I work on post-training open-source European foundation models, with a focus on multilinguality, language expansion and agentic AI.</p>
+    <p class="actions">
       <a class="btn solid" href="assets/Md_Badhon_Miah_CV.pdf" target="_blank" rel="noopener">View CV</a>
       <a class="btn" href="assets/Md_Badhon_Miah_CV.pdf" download="Md_Badhon_Miah_CV.pdf">Download CV</a>
-    </div>
-    <p class="links"><a href="mailto:badhon15121998@gmail.com">Email</a> <a href="https://github.com/badhon1512">GitHub</a> <a href="https://linkedin.com/in/mdbadhon98">LinkedIn</a></p>
+    </p>
   </div>
-
-  <figure class="demo" id="demo" data-on="lungs">
-    <svg viewBox="0 0 520 560" role="img" aria-label="Drawing of a chest X-ray with the lungs, pleura, heart and bones as separate regions">
-      <defs>
-        <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c69d6"/><stop offset="1" stop-color="#9db2f7"/></linearGradient>
-        <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9d5ff"/><stop offset="1" stop-color="#8ea5f0"/></linearGradient>
-        <clipPath id="plate"><rect width="520" height="560" rx="14"/></clipPath>
-        <g id="ribs">
-          <path d="M250 128C214 100 168 106 134 152"/><path d="M250 166C204 132 146 144 112 204"/>
-          <path d="M250 206C200 170 132 184 97 254"/><path d="M250 248C196 210 122 226 87 304"/>
-          <path d="M250 292C194 254 116 270 80 354"/><path d="M250 338C192 300 112 318 76 402"/>
-          <path d="M250 384C192 348 112 366 76 446"/>
-        </g>
-      </defs>
-      <g clip-path="url(#plate)">
-        <rect width="520" height="560" fill="#0b1a5e"/>
-        <path fill="url(#body)" d="M220 0C222 58 206 74 150 88C76 106 34 132 20 210L20 560H500L500 210C486 132 444 106 370 88C314 74 298 58 300 0Z"/>
-        <g class="part" data-part="lungs" fill="#13257a">
-          <path d="M205 112C150 118 104 200 92 300C84 362 82 412 86 444C122 402 192 396 232 424C238 350 240 230 233 160C230 130 222 110 205 112Z"/>
-          <path d="M315 112C370 118 416 200 428 300C436 362 438 424 434 458C408 428 380 418 340 424C330 360 296 300 288 240C284 190 290 110 315 112Z"/>
-        </g>
-        <g fill="#dbe3ff" opacity=".55">
-          <rect x="243" y="20" width="34" height="30" rx="7"/><rect x="243" y="56" width="34" height="30" rx="7"/><rect x="243" y="92" width="34" height="30" rx="7"/><rect x="242" y="128" width="36" height="32" rx="7"/><rect x="242" y="166" width="36" height="32" rx="7"/><rect x="241" y="204" width="38" height="34" rx="7"/><rect x="241" y="244" width="38" height="34" rx="7"/><rect x="240" y="284" width="40" height="36" rx="7"/><rect x="240" y="326" width="40" height="36" rx="7"/><rect x="239" y="368" width="42" height="38" rx="7"/><rect x="239" y="412" width="42" height="38" rx="7"/><rect x="238" y="456" width="44" height="40" rx="7"/><rect x="238" y="502" width="44" height="40" rx="7"/>
-        </g>
-        <path class="part" data-part="heart" fill="url(#heart)" d="M244 232C280 206 312 232 332 288C352 340 374 392 354 420C312 442 250 440 222 414C214 350 218 256 244 232Z"/>
-        <g class="part line" data-part="bones" fill="none" stroke="#dbe3ff" stroke-width="11" stroke-linecap="round">
-          <use href="#ribs"/><use href="#ribs" transform="translate(520 0) scale(-1 1)"/>
-          <path stroke-width="15" d="M232 104C190 116 130 74 66 118M288 104C330 116 390 74 454 118"/>
-        </g>
-        <path class="part line" data-part="pleura" fill="none" stroke="#dbe3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M205 112C150 118 104 200 92 300C84 362 82 412 86 444C122 402 192 396 232 424M315 112C370 118 416 200 428 300C436 362 438 424 434 458C408 428 380 418 340 424"/>
-        <text x="468" y="58" fill="#fff" font-size="38" font-weight="700" text-anchor="middle">L</text>
-      </g>
-    </svg>
-    <div class="report">
-      <p class="free"><span data-part="lungs">Streaky opacity at the left base, likely atelectasis.</span> <span data-part="heart">Heart size is normal.</span> <span data-part="pleura">No effusion or pneumothorax.</span> <span data-part="bones">No acute fracture.</span></p>
-      <div class="rows">
-        <button type="button" data-part="lungs" aria-pressed="true"><b>Lungs and airways</b>Left basal atelectasis</button>
-        <button type="button" data-part="pleura" aria-pressed="false"><b>Pleura</b>No effusion, no pneumothorax</button>
-        <button type="button" data-part="heart" aria-pressed="false"><b>Cardiovascular</b>Normal heart size</button>
-        <button type="button" data-part="bones" aria-pressed="false"><b>Musculoskeletal</b>No acute fracture</button>
-      </div>
+  </div>
+  <figure class="space" id="space">
+    <div class="status"><p>Inside a multilingual language model</p><button type="button" id="play">Replay</button></div>
+    <div class="field" role="group" aria-label="Map of 48 words in eight languages inside a language model. Use the arrow keys to move between words."><svg aria-hidden="true"></svg></div>
+    <div class="layers">
+      <label for="layer"><b id="layer-name">Token embeddings</b> <span id="layer-match"></span></label>
+      <input type="range" id="layer" min="0" max="12" step="1" value="0">
+      <div class="ends" aria-hidden="true"><span>Token embeddings</span><span>Hidden layers</span><span>Last layer</span></div>
     </div>
-    <figcaption>What my chest X-ray work does: sort a free-text report into findings by anatomy. Pick a row to trace it. Made-up example, not patient data.</figcaption>
+    <dl class="steps">
+      <div><dt>Word</dt><dd id="s-word"></dd></div>
+      <div><dt>Tokens</dt><dd id="s-token"></dd></div>
+      <div><dt>Representation</dt><dd id="s-values"></dd></div>
+      <div><dt>Closest words</dt><dd id="s-near"></dd></div>
+    </dl>
+    <figcaption>Real hidden states from an <a href="https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2">open 12-layer model</a> trained on translated text: 384 numbers per word, drawn in two dimensions and nudged apart for reading. Pick a word to follow it.</figcaption>
+    <noscript>This figure needs JavaScript.</noscript>
   </figure>
-</section>
+</div>
 
-<section class="band" id="research">
-  <h2>Research interests</h2>
-  <div class="three">
-    <div><h3>Multilingual models</h3><p>Multilingual post-training, cross-lingual generalization and low-resource NLP. I want to know why the same model does well in one language and poorly in another.</p></div>
-    <div><h3>Agentic AI</h3><p>Systems in which language models plan, use tools and revise their work from feedback, including small open-source models.</p></div>
-    <div><h3>Evaluation and reliability</h3><p>Benchmarks and metrics for evidence-grounded reasoning that show where a model stops being dependable.</p></div>
+<section id="news">
+  <h2>News</h2>
+  <div>
+    <ul>
+      <li class="news" id="news-wuerzburg"><p class="when">Nov 2026</p><div><h3><a href="#news-wuerzburg">Joined the University of Würzburg</a></h3><p>Post-training multilingual foundation models in the SOOFI project.</p></div><template><p>I joined the Chair for Natural Language Processing at CAIDAS as an AI researcher.</p><p>In the SOOFI project I work on post-training sovereign open-source European foundation models. My focus is multilinguality, adding new languages after training, and agentic abilities.</p><div class="chips"><a class="chip" href="https://www.soofi.info">SOOFI website</a><a class="chip" href="#experience">My experience</a></div></template></li>
+      <li class="news" id="news-ijcars"><p class="when">Nov 2026</p><div><h3><a href="#news-ijcars">Journal paper published in IJCARS</a></h3><p>RadStructAgent: small language models that structure radiology reports as agents.</p></div><template><p>RadStructAgent turns free-text chest X-ray reports into structured ones with small open-source language models. A judge checks each result, and the model revises it.</p><p>The paper was accepted on 13 October 2026 and published online on 6 November 2026. It is open access, and the code is public.</p><div class="chips"><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Read the paper</a><button type="button" class="chip" data-ai="radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div></template></li>
+    </ul>
+    <div class="photos">
+      <article class="news wide" id="news-bvm-talk">
+        <img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026">
+        <p class="when">Mar 2026</p>
+        <h3><a href="#news-bvm-talk">Presented our paper at BVM 2026</a></h3>
+        <p>Vision-language models for structured radiology reports, in Lübeck.</p>
+        <template><div class="pics"><img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026"></div><div class="chips"><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-ai="bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>I presented our paper at the German Conference on Medical Image Computing (BVM), held in Lübeck from 15 to 17 March 2026.</p><p>The talk covered how training on structured reports helps vision-language models describe chest X-rays more consistently.</p></template>
+      </article>
+      <article class="news tall" id="news-award">
+        <img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate">
+        <p class="when">Mar 2026</p>
+        <h3><a href="#news-award">Best Paper Prize, 3rd place</a></h3>
+        <p>One of the three best contributions at BVM 2026.</p>
+        <template><div class="pics"><img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate"></div><div class="chips"><a class="chip" href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Announcement by FAU</a><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-ai="bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>Our paper received the BVM Best Paper Prize 2026, 3rd place. The prize goes to the three best scientific contributions of the conference and is decided by the BVM award committee.</p><p>Awarded to Md Badhon Miah, Lukas Buess and Andreas Maier.</p></template>
+      </article>
+      <article class="news tall" id="news-thesis">
+        <img src="assets/news/thesis-talk.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah presenting the master thesis next to a screen with its title slide">
+        <p class="when">2026</p>
+        <h3><a href="#news-thesis">Presented my master thesis</a></h3>
+        <p>Federated learning for private chest X-ray reporting. Grade 1.0.</p>
+        <template><div class="pics"><img src="assets/news/thesis-talk.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah presenting the master thesis next to a screen with its title slide"><img src="assets/news/thesis-portrait.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah at a laptop beside the title slide of the master thesis"></div><div class="chips"><a class="chip" href="https://lme.tf.fau.de/">Pattern Recognition Lab</a><a class="chip" href="#education">My education</a></div><p>I presented my master thesis at the Pattern Recognition Lab, FAU Erlangen-Nürnberg: Privacy-Preserving Structured Chest X-Ray Report Generation using Multimodal Large Language Models within a Federated Learning Framework.</p><p>It was supervised by Lukas Buess and Prof. Dr.-Ing. habil. Andreas Maier and graded 1.0.</p></template>
+      </article>
+      <article class="news wide" id="news-bvm-group">
+        <img src="assets/news/bvm-group.jpg" width="480" height="328" loading="lazy" alt="Group photo of conference participants in front of the BVM banner">
+        <p class="when">Mar 2026</p>
+        <h3><a href="#news-bvm-group">Three days at BVM in Lübeck</a></h3>
+        <p>With other participants of the conference.</p>
+        <template><div class="pics"><img src="assets/news/bvm-group.jpg" width="480" height="328" loading="lazy" alt="Group photo of conference participants in front of the BVM banner"></div><div class="chips"><button type="button" class="chip" data-news="bvm-talk">My talk</button><button type="button" class="chip" data-news="award">The award</button></div><p>Three days of talks and posters on medical image computing, with other participants of BVM 2026.</p></template>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="band tint" id="publications">
-  <h2>Publications</h2>
-
-  <article class="paper">
-    <div>
+<section id="publications">
+  <h2>Papers</h2>
+  <ul>
+    <li><div><p class="when">2026</p><button type="button" class="thumb" data-film="xray-report" aria-label="Watch the video about structured X-ray reports"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/xray-report.svg"><img class="art" src="assets/art/xray-report.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting</a></h3>
-      <p class="by"><b>B. Miah</b>, L. Buess, A. Maier. BVM 2026</p>
-      <p class="prize"><a href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Best Paper Prize, 3rd place</a></p>
-      <p>Introduces SRRG-Benchmark, which tests how well LLMs turn free-text chest X-ray reports into structured ones. Models fine-tuned on the structured reports beat those trained on free text, with similar gains for MedGemma and Qwen3-VL.</p>
-    </div>
-    <dl>
-      <div><dt>RadGraph F1, MedGemma</dt><dd>0.27 → 0.38</dd></div>
-      <div><dt>GREEN clinical accuracy, MedGemma</dt><dd>0.50 → 0.53</dd></div>
-    </dl>
-  </article>
-
-  <article class="paper">
-    <div>
+      <p class="meta"><b>B. Miah</b>, L. Buess, A. Maier. BVM 2026.</p>
+      <p class="meta"><a href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Best Paper Prize, 3rd place</a></p>
+      <div class="chips"><button type="button" class="chip strong" data-ai="bvm" aria-expanded="false" aria-controls="ai-bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Paper</a><button type="button" class="chip" data-cite="bib-bvm">Copy citation</button></div>
+      <pre class="bib" id="bib-bvm" hidden>@inproceedings{miah2026vision,
+  title     = {Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting},
+  author    = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
+  booktitle = {Bildverarbeitung f{\"u}r die Medizin 2026},
+  year      = {2026},
+  doi       = {10.1007/978-3-658-51100-5_15}
+}</pre>
+      <div class="ai" id="ai-bvm" hidden>
+        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
+        <div><p>Free-text chest X-ray reports vary a lot, which makes them hard to learn from. This paper introduces SRRG-Benchmark, which tests how well large language models turn such reports into a fixed structure. It then trains vision-language models on the structured reports and compares them with models trained on free text.</p></div>
+        <div hidden><ul class="dots"><li>MedGemma, clinical accuracy (GREEN): 0.50 with free text, 0.53 with structured reports.</li><li>MedGemma, RadGraph F1: 0.27 with free text, 0.38 with structured reports.</li><li>Qwen3-VL shows similar gains.</li></ul></div>
+        <div hidden><p>Every radiologist writes differently, so reports on similar X-rays can look very different. Here, an AI first sorts each report under fixed headings, such as lungs and airways. A second AI that learns from these tidy reports then writes more accurate ones.</p></div>
+        <p class="note">AI-generated by Claude from the results in my CV, the award announcement and the abstract of the follow-up paper, not from the full text.</p>
+      </div>
+    </div></li>
+    <li><div><p class="when">2026</p><button type="button" class="thumb" data-film="judge" aria-label="Watch the video about RadStructAgent"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/judge.svg"><img class="art" src="assets/art/judge.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://link.springer.com/article/10.1007/s11548-026-03811-z">RadStructAgent: Agentic Structuring of Free-Text Chest X-ray Reports with Small Language Models</a></h3>
-      <p class="by"><b>M. B. Miah</b>*†, L. Buess†, A. Maier. IJCARS<br><small>† equal contribution, * corresponding author</small></p>
-      <p>An agentic framework in which open-source small language models structure a report, a judge gives feedback, and the model revises. Gains from structured supervision held across 10 institutions and 97K samples.</p>
-    </div>
-    <dl>
-      <div><dt>GREEN, Qwen3-8B</dt><dd>0.863 → 0.881</dd></div>
-      <div><dt>RadFAA, Qwen3-8B</dt><dd>0.889 → 0.902</dd></div>
-    </dl>
-  </article>
-
-  <article class="paper">
-    <div>
+      <p class="meta"><b>M. B. Miah</b>*†, L. Buess†, A. Maier. IJCARS.</p>
+      <p class="note">† equal contribution, * corresponding author</p>
+      <div class="chips"><button type="button" class="chip strong" data-ai="radstructagent" aria-expanded="false" aria-controls="ai-radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Paper</a><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a><button type="button" class="chip" data-cite="bib-radstructagent">Copy citation</button></div>
+      <pre class="bib" id="bib-radstructagent" hidden>@article{miah2026radstructagent,
+  title   = {RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models},
+  author  = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
+  journal = {International Journal of Computer Assisted Radiology and Surgery},
+  year    = {2026},
+  month   = nov,
+  doi     = {10.1007/s11548-026-03811-z}
+}</pre>
+      <div class="ai" id="ai-radstructagent" hidden>
+        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
+        <div><p>The paper first confirms, on 97,000 samples from 10 institutions, that vision-language models learn chest X-ray reporting better from structured reports than from free text. It then presents RadStructAgent, which creates those structured reports with small open-source language models: an orchestrator runs the steps, a judge gives feedback, and the model revises its answer.</p></div>
+        <div hidden><ul class="dots"><li>Report generation with Qwen2.5-VL-3B: GREEN rises from 0.494 to 0.539 with structured training.</li><li>Structuring with Qwen3-4B: GREEN 0.844 to 0.867, RadFAA 0.883 to 0.891.</li><li>Structuring with Qwen3-8B: GREEN 0.863 to 0.881, RadFAA 0.889 to 0.902.</li><li>The structuring step was tested on 1,000 free-text reports.</li></ul></div>
+        <div hidden><p>Small AI models can run offline, which helps keep patient data private. RadStructAgent helps them do better by working in rounds: write a structured report, have it checked, then fix what the check found.</p></div>
+        <p class="note">AI-generated by Claude from the abstract of the paper.</p>
+      </div>
+    </div></li>
+    <li><div><p class="when">2022</p><button type="button" class="thumb" data-film="fake-news" aria-label="Watch the video about fake news detection"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/fake-news.svg"><img class="art" src="assets/art/fake-news.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">A Comparative Analysis on Fake News Detection Methods</a></h3>
-      <p class="by">A. Saha, K. Tawhid, <b>M. B. Miah</b>, A. A. Somudro, D. Nandi. ICCA 2022, ACM</p>
-    </div>
-  </article>
+      <p class="meta">A. Saha, K. Tawhid, <b>M. B. Miah</b>, A. A. Somudro, D. Nandi. ICCA 2022, ACM.</p>
+      <div class="chips"><button type="button" class="chip strong" data-ai="fakenews" aria-expanded="false" aria-controls="ai-fakenews">AI summary</button><button type="button" class="chip" data-film="fake-news">Watch video</button><a class="chip" href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">Paper</a><button type="button" class="chip" data-cite="bib-fakenews">Copy citation</button></div>
+      <pre class="bib" id="bib-fakenews" hidden>@inproceedings{saha2022fakenews,
+  title     = {A Comparative Analysis on Fake News Detection Methods},
+  author    = {Saha, A. and Tawhid, K. and Miah, M. B. and Somudro, A. A. and Nandi, D.},
+  booktitle = {ICCA 2022},
+  publisher = {ACM},
+  year      = {2022},
+  doi       = {10.1145/3542954.3543010}
+}</pre>
+      <div class="ai" id="ai-fakenews" hidden>
+        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
+        <div><p>This review explains what fake news is, how it is made and how it affects society. It then groups existing detection methods by set criteria and compares them.</p></div>
+        <div hidden><ul class="dots"><li>A table that compares existing detection methods side by side.</li><li>Suggestions for future work.</li></ul></div>
+        <div hidden><p>Many people believe a story because it is widely shared. The paper looks at the ways researchers try to spot false stories automatically and shows how those ways differ.</p></div>
+        <p class="note">AI-generated by Claude from the abstract of the paper.</p>
+      </div>
+    </div></li>
+    <li><div><p class="when">In preparation</p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/balance.svg"><img class="art" src="assets/art/balance.gif" width="160" height="120" loading="lazy" alt="A scale with a Bengali letter and an English letter, out of balance"></picture></div><div><h3>Beyond Learned Weights: Cross-Language Performance Gaps in Small Language Models Under Matched Supervision</h3><p>Are some languages really harder for small models, or did pretraining just favour others? We compare models with and without their pretrained weights.</p></div></li>
+    <li><div><p class="when">In preparation</p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/bench.svg"><img class="art" src="assets/art/bench.gif" width="160" height="120" loading="lazy" alt="A magnifying glass checking lines between curly brackets"></picture></div><div><h3>StructBench: A Multilingual Benchmark for Evidence-Grounded Structured Extraction and Reasoning</h3><p>Finds the point where models stop being reliable: extracting facts, normalizing them or reasoning about them.</p></div></li>
+    <li><div><p class="when">In preparation</p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/hospitals.svg"><img class="art" src="assets/art/hospitals.gif" width="160" height="120" loading="lazy" alt="Three hospitals connected through a lock"></picture></div><div><h3>FedXMRG: Expertise-Aware Federated Vision-Language Learning for Structured Medical Report Generation</h3><p>Hospitals share what their models learned about each part of the body, but never the raw patient data.</p></div></li>
+  </ul>
+</section>
 
-  <h2 class="sub">In preparation</h2>
-  <div class="three">
-    <div><h3>Beyond Learned Weights</h3><p>Cross-language performance gaps in small language models under matched supervision. Do the gaps remain once pretrained weights are removed?</p></div>
-    <div><h3>StructBench</h3><p>A multilingual benchmark for evidence-grounded structured extraction and reasoning, built to show at which step reliability degrades.</p></div>
-    <div><h3>FedXMRG</h3><p>Expertise-aware federated learning for structured medical reports. Hospitals share anatomy-level knowledge without sharing raw patient data. With L. Buess (equal contribution), S. Tayebi Arasteh and A. Maier.</p></div>
+<section id="agents">
+  <div class="intro-agents">
+    <h2>Agentic AI</h2>
+    <p>This is the cool part. These agents plan their work, pick their own tools and check their own results. Choose one and watch it go.</p>
+    <div class="pick" role="group" aria-label="Choose an agent"></div>
+  </div>
+  <div class="run">
+    <div class="stage" hidden></div>
+    <article class="agent" data-tag="From bug ticket to pull request">
+      <h3>Ticket2Patch</h3>
+      <p>Investigates a Jira issue, finds the root cause, writes the fix in an isolated copy of the code and opens a draft pull request.</p>
+      <p class="stack">Built with LangGraph, MCP, FastAPI, PostgreSQL and Next.js</p>
+      <div class="chips"><a class="chip" href="https://github.com/badhon1512/ticket2patch">Code</a></div>
+      <ol class="flow">
+        <li data-name="Ticket">Reads the Jira ticket. “It’s broken” counts as a description.</li>
+        <li data-name="Investigate">Searches the code and GitHub for evidence.</li>
+        <li data-name="Root cause">Names the cause before it touches any code.</li>
+        <li data-name="Patch">Edits an isolated copy, so production can stay calm.</li>
+        <li data-name="Guard">Checks that the diff contains exactly the files it meant to change.</li>
+        <li data-name="Draft PR">Opens a draft pull request. It is not allowed to merge its own work.</li>
+      </ol>
+    </article>
+    <article class="agent" data-tag="Data analyst and support team">
+      <h3>ProductAI</h3>
+      <p>Answers business questions from a shop’s database and documents, with charts and reports. You can host it yourself.</p>
+      <p class="stack">Built with LangGraph, MCP, RAG, FastAPI, PostgreSQL and Next.js</p>
+      <div class="chips"><a class="chip" href="https://product-ai.up.railway.app/">Live demo</a><a class="chip" href="https://github.com/badhon1512/DevAnalystAgent">Code</a></div>
+      <ol class="flow">
+        <li data-name="Question">“Which products will run out soon?”</li>
+        <li data-name="Guardrail">Checks the request before anything else happens.</li>
+        <li data-name="Plan">Splits the question into steps and picks the tools.</li>
+        <li data-name="SQL">Queries the database, read-only. It can look but not touch.</li>
+        <li data-name="Python">Runs its own analysis code in a sandbox, where mistakes stay small.</li>
+        <li data-name="Report">Returns a chart and a report, with the data behind them.</li>
+      </ol>
+    </article>
+    <article class="agent" data-tag="Meetings that remember themselves">
+      <h3>ConvoWeave</h3>
+      <p>Turns a recorded or live conversation into a transcript with speakers, a summary, action items and answers that cite their source.</p>
+      <p class="stack">Built with LangGraph, FastAPI, PostgreSQL and Next.js</p>
+      <div class="chips"><a class="chip" href="https://github.com/badhon1512/ConvoWeave">Code</a></div>
+      <ol class="flow">
+        <li data-name="Audio">Records a live conversation or takes an uploaded file.</li>
+        <li data-name="Speakers">Works out who said what, and when. Awkward, but useful.</li>
+        <li data-name="Summary">Writes the key points, decisions and action items.</li>
+        <li data-name="Check">Makes sure every citation points to a real moment in the transcript.</li>
+        <li data-name="Answers">Answers questions and shows where it was said.</li>
+      </ol>
+    </article>
+    <article class="agent" data-tag="Tidy radiology reports">
+      <h3>RadStructAgent</h3>
+      <p>Turns free-text chest X-ray reports into structured ones with small open-source models that can run locally. Published in IJCARS.</p>
+      <p class="stack">Built with vLLM, Transformers and PyTorch</p>
+      <div class="chips"><button type="button" class="chip" data-ai="radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div>
+      <ol class="flow">
+        <li data-name="Report">Takes a free-text report. Every radiologist has their own style.</li>
+        <li data-name="Draft">A small language model writes the first structured version.</li>
+        <li data-name="Facts judge">Checks that the draft stays true to the original findings.</li>
+        <li data-name="Anatomy judge">Checks that each finding sits under the right body part.</li>
+        <li data-name="Revise">Rewrites the report using the feedback. We have all been there.</li>
+        <li data-name="Facts judge">Checks again. Judges are like that.</li>
+        <li data-name="Final">Keeps the best version and stops.</li>
+      </ol>
+    </article>
+    <article class="agent" data-tag="Job hunting, but delegated">
+      <h3>CareerAgent Pro</h3>
+      <p>Searches job boards, scores each posting against your CV and drafts a cover letter.</p>
+      <p class="stack">Built with LangGraph, Playwright, FastAPI and Next.js</p>
+      <div class="chips"><a class="chip" href="https://github.com/badhon1512/CareerAgent-Pro">Code</a></div>
+      <ol class="flow">
+        <li data-name="CV">Reads your CV and the job you are looking for.</li>
+        <li data-name="Job search">Asks the job search services first.</li>
+        <li data-name="Browser">Opens job portals in a browser and reads the postings for you.</li>
+        <li data-name="Score">Scores each job from 0 to 10 and lists what is missing. Ouch.</li>
+        <li data-name="Letter">Drafts a cover letter using only facts from the CV.</li>
+      </ol>
+    </article>
+    <p class="note">A simplified replay of each workflow, not a live run. The jokes are not in the code.</p>
   </div>
 </section>
 
-<section class="band" id="experience">
-  <h2>Experience</h2>
-  <ol class="time">
-    <li><p class="when">Nov 2026 – present</p><div><h3>AI Researcher, LLMs and post-training</h3><p class="where">Chair for Natural Language Processing, CAIDAS, University of Würzburg</p><p>Post-training sovereign open-source European foundation models in the <a href="https://www.soofi.info">SOOFI</a> project, with a focus on multilinguality, post-hoc language expansion and agentic capabilities. The work covers SFT, DPO, LoRA/QLoRA, mixture-of-experts models and distributed PyTorch training on German HPC infrastructure.</p></div></li>
-    <li><p class="when">Apr 2024 – Jun 2026</p><div><h3>Conversational AI Software Engineer, working student</h3><p class="where">SoundHound AI, Berlin</p><p>Built an LLM evaluation pipeline across 9 languages, comparing GPT, Gemini and Mistral-Saba. The best model reached about 95.2% accuracy, and the results informed which model went to production. Also built an agentic system for intent classification and code generation that cut manual domain engineering by about 90%.</p></div></li>
-    <li><p class="when">Sep 2025 – Mar 2026</p><div><h3>Master thesis researcher</h3><p class="where">Pattern Recognition Lab, FAU Erlangen-Nürnberg</p><p>Developed SRRG-Benchmark, the RadFAA metric for anatomy-level assignment, and FedXMRG, a federated learning framework with anatomy-specific LoRA adapters.</p></div></li>
-    <li><p class="when">Jun – Oct 2023</p><div><h3>Research Assistant</h3><p class="where">FAU Erlangen-Nürnberg</p><p>Built a macOS-compatible Pyglet simulation environment for reinforcement learning in surgical robotics, and co-developed a Flask/SQLite platform where competition participants submit, run and evaluate their agents.</p></div></li>
-    <li><p class="when">Jan 2021 – Feb 2023</p><div><h3>Software Engineer</h3><p class="where"><a href="https://www.linkedin.com/company/bit-mascot/">Bit Mascot</a>, Dhaka</p><p>Built core backend services and REST APIs for <a href="https://www.eventbookings.com/">EventBookings</a>, a ticketing platform used by more than 20,000 event organizers, along with its social feed. Improved performance and reliability through unit, integration and functional testing.</p></div></li>
-  </ol>
-
-  <h2 class="sub" id="education">Education</h2>
-  <ol class="time">
-    <li><p class="when">Mar 2023 – May 2026</p><div><h3>M.Sc. in Artificial Intelligence, grade 1.4</h3><p class="where">Friedrich-Alexander-Universität Erlangen-Nürnberg</p><p>Thesis, grade 1.0: Privacy-Preserving Structured Chest X-Ray Report Generation using Multimodal LLMs within a Federated Learning Framework. Advisors: L. Buess and Prof. Dr. A. Maier.</p></div></li>
-    <li><p class="when">Mar 2018 – Dec 2021</p><div><h3>B.Sc. in Computer Science and Engineering, German grade 1.1</h3><p class="where">American International University-Bangladesh, Dhaka</p></div></li>
-  </ol>
-</section>
-
-<section class="band tint" id="projects">
-  <h2>Projects</h2>
-  <div class="two">
+<section id="projects">
+  <h2>More projects</h2>
+  <div class="cards">
     <article>
+      <img class="art" src="assets/art/guide-dog.svg" width="160" height="120" loading="lazy" alt="A robot guide dog on a sidewalk">
       <h3>SideWalkGPT</h3>
-      <p>Navigation help for sidewalks from fine-tuned multimodal LLMs. I built a dataset pairing street images, segmentation maps and navigation text, then fine-tuned Qwen2.5-VL-7B and Florence-2.0 with QLoRA and 4-bit quantization. It reaches a BERTScore of 0.91 on held-out descriptions.</p>
+      <p>Describes sidewalks and obstacles for blind and visually impaired people. Two vision-language models, fine-tuned with QLoRA on a custom dataset.</p>
       <p class="links"><a href="https://github.com/badhon1512/navsight-llms">Code</a></p>
     </article>
     <article>
-      <h3>ProductAI</h3>
-      <p>A self-hosted, open-source multi-agent platform for data analysis, policy-grounded answers over internal documents, and customer support. Built with LangGraph, RAG and MCP, with read-only SQL, sandboxed Python, tracing and cost tracking.</p>
-      <p class="links"><a href="https://github.com/badhon1512/DevAnalystAgent">Code</a> <a href="https://product-ai.up.railway.app/">Live demo</a></p>
+      <img class="art" src="assets/art/heavy-token.svg" width="160" height="120" loading="lazy" alt="One heavy token bends the line under it">
+      <h3>Penalize Where It Matters</h3>
+      <p>Teaches Qwen3-8B to follow rules by giving the tokens that carry a rule up to four times the weight. The rule score rose from 0.64 to 0.74 on 90 test examples.</p>
+      <p class="links"><a href="https://github.com/badhon1512/protocol-post-training">Code</a></p>
+    </article>
+    <article>
+      <img class="art" src="assets/art/urgent.svg" width="160" height="120" loading="lazy" alt="A support ticket that says: urgent, they all are">
+      <h3>Ticket Priority</h3>
+      <p>Predicts how urgent a support ticket really is, with the full MLOps setup around it: tracking, pipelines, tests and an app.</p>
+      <p class="links"><a href="https://github.com/badhon1512/stpp-e2e-mlops">Code</a></p>
     </article>
   </div>
-  <h2 class="sub">Skills</h2>
-  <dl class="skills">
-    <div><dt>Frameworks</dt><dd>PyTorch, Transformers, LangChain, LangGraph, MCP, vLLM, n8n, FastAPI, MLflow</dd></div>
-    <div><dt>Programming, cloud and data</dt><dd>Python, C++, JavaScript, Next.js, Git, Linux, Docker, AWS, PostgreSQL</dd></div>
-    <div><dt>Languages</dt><dd>English (professional proficiency), Bengali (native), German</dd></div>
-  </dl>
 </section>
 
-<section class="band cv" id="cv">
+<section id="experience" class="small-art">
+  <h2>Experience</h2>
+  <ul>
+    <li><div><p class="when">Nov 2026 – present</p><img class="art" src="assets/art/letters.svg" width="160" height="120" loading="lazy" alt=""></div><div>
+      <h3>AI Researcher, LLMs and Post-Training</h3>
+      <p class="meta">Chair for NLP, CAIDAS, University of Würzburg</p>
+      <p>Post-training multilingual foundation models with SFT, DPO and LoRA/QLoRA, using distributed PyTorch on German HPC infrastructure.</p>
+    </div></li>
+    <li><div><p class="when">Apr 2024 – Jun 2026</p><img class="art" src="assets/art/voice.svg" width="160" height="120" loading="lazy" alt=""></div><div>
+      <h3>Conversational AI Software Engineer (Working Student)</h3>
+      <p class="meta">SoundHound AI, Berlin</p>
+      <p>Built an LLM evaluation pipeline across 9 languages that informed production model selection, and an agentic system that cut manual domain engineering by about 90%.</p>
+    </div></li>
+    <li><div><p class="when">Sep 2025 – Mar 2026</p><img class="art" src="assets/art/federated.svg" width="160" height="120" loading="lazy" alt=""></div><div>
+      <h3>Master Thesis Researcher</h3>
+      <p class="meta">Pattern Recognition Lab, FAU Erlangen-Nürnberg</p>
+      <p>Developed a benchmark, a metric and a federated learning framework for structured chest X-ray reporting.</p>
+    </div></li>
+    <li><div><p class="when">Jun 2023 – Oct 2023</p><img class="art" src="assets/art/robot-arm.svg" width="160" height="120" loading="lazy" alt=""></div><div>
+      <h3>Research Assistant</h3>
+      <p class="meta">FAU Erlangen-Nürnberg</p>
+      <p>Built a simulation environment for reinforcement learning in surgical robotics and co-developed a competition platform.</p>
+    </div></li>
+    <li><div><p class="when">Jan 2021 – Feb 2023</p><img class="art" src="assets/art/tickets.svg" width="160" height="120" loading="lazy" alt=""></div><div>
+      <h3>Software Engineer</h3>
+      <p class="meta">Bit Mascot, Dhaka</p>
+      <p>Built backend services and REST APIs for <a href="https://www.eventbookings.com/">EventBookings</a>, used by more than 20,000 event organizers.</p>
+    </div></li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li><p class="when">Mar 2023 – May 2026</p><div>
+      <h3>M.Sc. in Artificial Intelligence</h3>
+      <p class="meta">Friedrich-Alexander-Universität Erlangen-Nürnberg</p>
+      <p>Grade 1.4, thesis grade 1.0</p>
+    </div></li>
+    <li><p class="when">Mar 2018 – Dec 2021</p><div>
+      <h3>B.Sc. in Computer Science and Engineering</h3>
+      <p class="meta">American International University-Bangladesh</p>
+      <p>German grade 1.1</p>
+    </div></li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
   <div>
-    <h2>Curriculum vitae</h2>
-    <p>The full two-page CV as a PDF, with publications, manuscripts in preparation and project links.</p>
-    <div class="actions">
-      <a class="btn solid" href="assets/Md_Badhon_Miah_CV.pdf" target="_blank" rel="noopener">View CV</a>
-      <a class="btn" href="assets/Md_Badhon_Miah_CV.pdf" download="Md_Badhon_Miah_CV.pdf">Download CV</a>
-    </div>
+  <figure class="graph" id="graph" hidden>
+    <figcaption>Where I used what. Pick a skill or a project to follow its connections.</figcaption>
+    <div class="web"><svg aria-hidden="true"></svg><div class="col" role="group" aria-label="Skills"></div><div class="col" role="group" aria-label="Work and projects"></div></div>
+    <p class="found" aria-live="polite"></p>
+  </figure>
+  <ul>
+    <li><p class="when">Research</p><p>Cross-lingual generalization, low-resource NLP, evidence-grounded reasoning, model evaluation and reliability</p></li>
+    <li><p class="when">Frameworks</p><p>PyTorch, Transformers, LangChain, LangGraph, MCP, vLLM, n8n, FastAPI, MLflow</p></li>
+    <li><p class="when">Tools</p><p>Python, C++, JavaScript, Next.js, Git, Linux, Docker, AWS, PostgreSQL</p></li>
+    <li><p class="when">Languages</p><p>English (professional proficiency), Bengali (native), German</p></li>
+  </ul>
   </div>
-  <a class="sheet" href="assets/Md_Badhon_Miah_CV.pdf" target="_blank" rel="noopener"><img src="assets/cv-preview.png" width="680" height="880" loading="lazy" alt="Open the CV: preview of its first page"></a>
 </section>
 
-<section class="band" id="contact">
-  <h2>Contact</h2>
-  <p>I live in Erlangen, Germany, and am open to relocating. Email is the best way to reach me.</p>
-  <p class="mail"><a href="mailto:badhon15121998@gmail.com">badhon15121998@gmail.com</a></p>
-  <p class="links"><a href="https://github.com/badhon1512">GitHub</a> <a href="https://linkedin.com/in/mdbadhon98">LinkedIn</a></p>
+<section id="break">
+  <h2>Take a break</h2>
+  <div class="game">
+    <p>Dodge the hallucinations and catch the real sources. It’s a remake of <a href="https://github.com/badhon1512/Escape_if_u_Can_Game_By_using_p5-js">Escape If U Can</a>, a game I wrote in 2021, when the obstacles were still just obstacles.</p>
+    <div class="arena"><canvas role="img" aria-label="Game: a robot dodges falling hallucinations"></canvas><div class="over"><p>Ready?</p><button type="button" class="btn solid">Start</button></div></div>
+    <p class="score"><span>Score <b id="g-score">0</b></span> <span>Level <b id="g-level">1</b></span> <span>Lives <b id="g-lives">3</b></span> <span>Best <b id="g-best">0</b></span></p>
+    <p class="note">Move with the arrow keys, your mouse or your finger.</p>
+  </div>
 </section>
 
 </main>
 
-<footer><p>© 2026 Md Badhon Miah</p><a href="#home">Back to top</a></footer>
+<footer id="contact">
+  <h2>Let’s talk</h2>
+  <p>I’m based in Erlangen, Germany, and open to relocating.</p>
+  <p class="mail"><a href="mailto:badhon15121998@gmail.com">badhon15121998@gmail.com</a></p>
+  <p class="links"><a href="https://github.com/badhon1512">GitHub</a> <a href="https://linkedin.com/in/mdbadhon98">LinkedIn</a> <a href="assets/Md_Badhon_Miah_CV.pdf" target="_blank" rel="noopener">CV</a></p>
+  <p class="note">© 2026 Md Badhon Miah</p>
+</footer>
+<svg class="sprite" aria-hidden="true"><symbol id="bot" viewBox="0 0 40 50"><path d="M20 10V5" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="4" r="3" fill="#ff9270"/><path d="M11 38 4 43M29 38l7 5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="5" y="9" width="30" height="22" rx="8" fill="#fff"/><rect x="9" y="14" width="22" height="12" rx="5" fill="#07303a"/><g class="eyes" fill="#ff9270"><circle cx="15.500" cy="20" r="2.500"/><circle cx="24.500" cy="20" r="2.500"/></g><rect x="10" y="33" width="20" height="14" rx="5" fill="#fff"/></symbol></svg>
+
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="bar"><p class="when"></p><button type="button" class="chip" id="share">Copy link</button><button type="button" class="chip" id="close">Close</button></div>
+  <h2 id="viewer-title"></h2>
+  <div class="body"></div>
+  <div class="bar"><button type="button" class="chip" id="prev">Previous</button><button type="button" class="chip" id="next">Next</button></div>
+</dialog>
+
+<dialog id="film" aria-labelledby="film-title">
+  <div class="bar"><h2 id="film-title"></h2><button type="button" class="chip" id="film-close">Close</button></div>
+  <video controls muted loop playsinline preload="none" width="1280" height="720"></video>
+  <p id="film-text"></p>
+</dialog>
+
+<script src="js/embeddings.js"></script>
 <script src="js/main.js"></script>
+<script src="js/site.js"></script>
+<script src="js/agents.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/game.js"></script>
 </body>
 </html>
