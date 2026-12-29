@@ -251,6 +251,8 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .lead { padding-right: var(--gutter); }
   .intro { padding-block: 24px 48px; }
+.col:first-of-type button { text-align: right; }
+@media (pointer: coarse) { .col button { min-height: 42px; } }
   .space { padding: 0 var(--gutter) 32px; }
   .field { min-height: 460px; }
   section, #agents { grid-template-columns: minmax(0, 1fr); }
@@ -273,10 +275,26 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .map button { font-size: 14px; }
   .says { flex-direction: column; align-items: flex-start; min-height: 168px; padding: 16px 18px; }
   .says .chip { margin-top: auto; }
-  .col button { padding: 3px 7px; font-size: 13.5px; }
+  .col button { min-height: 42px; padding: 3px 7px; font-size: 13.5px; }
   .col:last-child { max-width: 37%; }
   .found { min-height: 84px; }
-  .cards .art { max-width: 300px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .map .bot { transition: none; } .art, .map .bot svg, .eyes { animation: none !important; } }
+@media (max-width: 374px) {
+  .wide-only { display: none !important; }
+  .map button { width: 92px; margin-left: -46px; }
+  .col { max-width: 42%; }
+}
+@media (max-width: 340px) {
+  .col button { font-size: 12.5px; }
+  .mail { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .map .bot { transition: none; } .art, .map .bot svg, .eyes, .orbit svg, .beam { animation: none !important; } .box, .tag, .cartoon { transition: none !important; } }
 @media print { header, .actions, .space { display: none; } .hero { display: block; min-height: 0; } .hero, .lead a, .intro p, .intro .role { background: none; color: #000; } }
+  .seen { flex-direction: column; align-items: flex-start; }
+  /* jobs: small picture beside the date; projects: small picture beside the text */
+  .small-art li > div:first-child { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
+  .small-art .art { order: -1; width: 72px; margin: 0; border-radius: 9px; }
+  .cards article { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 16px; align-content: start; }
+  .cards article > * { grid-column: 2; }
+  .cards article > .art { grid-column: 1; grid-row: 1 / span 3; }
+  .cards h3 { margin-top: 0; }
