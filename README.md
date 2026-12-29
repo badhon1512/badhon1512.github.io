@@ -12,8 +12,16 @@ Open `index.html` in a browser, or run `npx serve .` in this folder.
 | --- | --- |
 | Text, papers, jobs, projects | `index.html` |
 | Colours and layout | `css/style.css` (colours are at the top) |
+| News | `index.html`: the text inside each `<template>` is what opens on click; photos are in `assets/news/` |
+| Agentic AI | `index.html`, section `agents`: each `<li>` is one step of the robot |
+| Skills graph | the two lists at the top of `js/skills.js` |
+| Paper videos | `assets/video/`: MP4 for the site, GIF for sharing; titles and texts are in `js/site.js` |
+| Pictures | `assets/art/`: papers use the GIF, and the SVG when a visitor has animations turned off |
+| Mini-game texts | the lists at the top of `js/game.js` |
+| AI summaries | `index.html`, in the blocks with the class `ai` |
+| Photo | Replace `assets/badhon-miah.jpg` with another square image |
+| Data in the language model figure | `js/embeddings.js`, computed once from an open model; the file explains each field |
 | CV | Replace `assets/Md_Badhon_Miah_CV.pdf`, keeping the filename |
-| CV preview image | `pdftoppm -r 80 -f 1 -l 1 -singlefile -png assets/Md_Badhon_Miah_CV.pdf assets/cv-preview` |
 
 ## Publish
 
