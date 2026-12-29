@@ -150,6 +150,7 @@ li .art { max-width: 170px; margin-top: 10px; }
 li:hover .art, .cards article:hover .art { animation: wiggle .5s ease; }
 @keyframes wiggle { 30% { transform: rotate(-2.5deg); } 65% { transform: rotate(2deg); } }
 
+li.news img { display: block; width: 100%; height: auto; margin-top: 16px; border-radius: 14px; }
 /* Videos about the papers */
 .thumb { position: relative; display: block; width: 100%; max-width: 170px; margin-top: 10px; padding: 0; border: 0; border-radius: 12px; background: none; cursor: pointer; }
 li .thumb .art { margin: 0; }
