@@ -116,54 +116,25 @@ h3 a:hover { text-decoration-color: var(--mark); }
 .photos .tall { grid-column: span 5; }
 .photos img { width: 100%; height: clamp(260px, 26vw, 350px); object-fit: cover; border-radius: 14px; }
 .photos .tall img { object-position: 50% 35%; }
-.photos > .news > img { margin-bottom: 12px; }
-
-/* AI view: patches, scan and detections on top of the photos (js/vision.js) */
-.seen { display: flex; align-items: center; justify-content: space-between; gap: 12px 28px; margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--line); }
-.seen p { max-width: 62ch; }
-.seen .chip { flex: none; }
-.seen + .photos { margin-top: 24px; }
-.vision { position: relative; margin-bottom: 12px; overflow: hidden; border-radius: 14px; background: var(--deep); }
-.vision img { display: block; }
-.patches, .boxes { position: absolute; inset: 0; width: 100%; height: 100%; }
-.patches { clip-path: inset(0 0 0 100%); }
-.waiting .patches { clip-path: inset(0); }
-.scanned .patches { transition: clip-path 1.2s cubic-bezier(.4, 0, .5, 1); }
-.beam { position: absolute; inset: 0; border-left: 4px solid var(--mark); opacity: 0; }
-.scanned .beam { animation: beam 1.2s cubic-bezier(.4, 0, .5, 1); }
-@keyframes beam { from { transform: none; opacity: 1; } 95% { opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
-.box { position: absolute; border: 2px solid var(--mark); border-radius: 6px; }
-.tag { position: absolute; padding: 2px 8px; border-radius: 5px; background: var(--mark); color: #0c2a31; font-size: 13px; line-height: 1.5; font-weight: 700; white-space: nowrap; }
-.box, .tag { opacity: 0; }
-.scanned .box, .scanned .tag { opacity: 1; transform: none; transition: opacity .25s var(--wait), transform .35s var(--wait); }
-.waiting .box { transform: scale(1.12); }
-.cartoon { --x: 50%; --y: 50%; clip-path: circle(0 at var(--x) var(--y)); transition: clip-path .7s cubic-bezier(.3, 0, .2, 1); }
-.drawn .cartoon { clip-path: circle(150% at var(--x) var(--y)); }
-.photos .vision .cartoon { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; }
-.vision .boxes { transition: opacity .3s; }
-.drawn .boxes { opacity: 0; }
-.seen .chips { flex: none; margin-top: 0; }
-.seen .chip[aria-pressed=true] { border-color: var(--link); background: var(--link); color: var(--bg); }
-.plain .patches, .plain .beam { display: none; }
-.plain .boxes { visibility: hidden; } /* not display: none, the labels are measured while hidden */
+/* Photos show their cartoon first and fade to the photo on hover */
+.swap { position: relative; margin-bottom: 12px; overflow: hidden; border-radius: 14px; }
+.swap img { display: block; }
+.cartoon { opacity: 1; transition: opacity .5s; }
+.photos .cartoon { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; }
+.orbit[aria-pressed=true] .cartoon, .news:has(:focus-visible) .cartoon { opacity: 0; }
+@media (hover: hover) { .orbit:hover .cartoon, .news:hover .cartoon { opacity: 0; } }
 .news { position: relative; }
 .news h3 a::after { content: ""; position: absolute; inset: 0; } /* the whole item is clickable */
 .news:hover h3 a { text-decoration-color: var(--mark); }
 .photos h3 + p { margin-top: 4px; }
 li.news img { display: block; width: 100%; height: auto; margin-top: 16px; border-radius: 14px; }
 
-/* Small buttons, AI summaries and the news viewer */
+/* Small buttons and the news viewer */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--soft); border-radius: 99px; background: none; color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
 .chip:hover { border-color: var(--ink); background: var(--card); text-decoration: none; }
 .chip.strong { border-color: var(--link); background: var(--link); color: var(--bg); }
 .chip.strong:hover { background: var(--ink); }
-.ai { margin-top: 14px; padding: 18px 20px; border-radius: 14px; background: var(--card); }
-.ai .tabs { display: flex; flex-wrap: wrap; gap: 4px clamp(14px, 2vw, 22px); margin-bottom: 10px; }
-.ai .tabs button { min-height: 44px; padding: 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--soft); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
-.ai .tabs button[aria-pressed=true] { border-color: var(--mark); color: var(--ink); }
-.ai .note { margin-top: 12px; }
-.dots li { display: list-item; margin-left: 20px; padding: 3px 0; border: 0; list-style: disc; }
 .bib { margin: 14px 0 0; padding: 14px 16px; overflow-x: auto; border-radius: 14px; background: var(--card); font-size: 14px; line-height: 1.5; }
 dialog { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0 clamp(18px, 4vw, 36px); border: 0; border-radius: 18px; background: var(--bg); color: var(--ink); overflow-y: auto; }
 dialog::backdrop { background: #041c23cc; }
@@ -306,7 +277,6 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .photos .wide, .photos .tall { grid-column: 1 / -1; }
   .photos img { height: auto; max-height: 440px; }
   li .art, .thumb { margin-bottom: 8px; }
-  .seen { flex-direction: column; align-items: flex-start; }
   /* jobs: small picture beside the date; projects: small picture beside the text */
   .small-art li > div:first-child { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
   .small-art .art { order: -1; width: 72px; margin: 0; border-radius: 9px; }
@@ -330,5 +300,5 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .col button { font-size: 12.5px; }
   .mail { font-size: 20px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .map .bot { transition: none; } .art, .map .bot svg, .eyes, .orbit svg, .beam { animation: none !important; } .box, .tag, .cartoon { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .map .bot { transition: none; } .art, .map .bot svg, .eyes, .orbit svg { animation: none !important; } .cartoon { transition: none !important; } }
 @media print { header, .actions, .space { display: none; } .hero { display: block; min-height: 0; } .hero, .lead a, .intro p, .intro .role { background: none; color: #000; } }

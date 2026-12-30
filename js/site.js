@@ -1,4 +1,4 @@
-// News viewer, AI summaries and copy buttons.
+// Portrait, news viewer, videos and copy buttons.
 {
   const items = [...document.querySelectorAll('.news')];
   const viewer = document.getElementById('viewer');
@@ -69,14 +69,10 @@
   film.addEventListener('click', (e) => { if (e.target === film) film.close(); });
   document.getElementById('film-close').addEventListener('click', () => film.close());
 
-  /* AI summaries and citations */
-  const summary = (key, show) => {
-    const panel = document.getElementById(`ai-${key}`), button = document.querySelector(`[aria-controls="ai-${key}"]`);
-    panel.hidden = !show;
-    button.setAttribute('aria-expanded', show);
-    button.textContent = show ? 'Hide AI summary' : 'AI summary';
-    return button;
-  };
+  /* Portrait: a tap or click keeps the photo, hovering is done in the CSS */
+  const portrait = document.querySelector('.orbit');
+  portrait.addEventListener('click', () => portrait.setAttribute('aria-pressed', portrait.getAttribute('aria-pressed') !== 'true'));
+
   document.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (!b) return;
@@ -86,20 +82,7 @@
       const bib = document.getElementById(b.dataset.cite);
       copy(bib.textContent, b, () => { bib.hidden = false; });
     }
-    if (b.dataset.ai && !b.hasAttribute('aria-expanded')) { // from a news item or an agent: go to the paper and open its summary
-      viewer.close();
-      const button = summary(b.dataset.ai, true);
-      button.focus({ preventScroll: true });
-      button.closest('li').scrollIntoView();
-    } else if (b.dataset.ai) summary(b.dataset.ai, b.getAttribute('aria-expanded') !== 'true');
   });
-  for (const tabs of document.querySelectorAll('.ai .tabs')) {
-    const buttons = [...tabs.children], pages = [...tabs.parentElement.children].slice(1, 4);
-    buttons.forEach((button, i) => button.addEventListener('click', () => {
-      buttons.forEach((el, k) => el.setAttribute('aria-pressed', k === i));
-      pages.forEach((el, k) => { el.hidden = k !== i; });
-    }));
-  }
 
   const linked = items.findIndex((item) => `#${item.id}` === location.hash);
   if (linked >= 0) open(linked);

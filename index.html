@@ -50,7 +50,7 @@
     </nav>
   </header>
   <div class="intro">
-    <button type="button" class="orbit" aria-pressed="false" aria-label="Portrait of Md Badhon Miah. Show it as a cartoon."><span class="photo"><img src="assets/badhon-miah.jpg" width="460" height="460" alt=""></span><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="76"/><circle class="node" cx="80" cy="4" r="5"/><circle class="node" cx="145.8" cy="118" r="3.5"/><circle class="node" cx="14.2" cy="118" r="3.5"/></svg></button>
+    <button type="button" class="orbit" aria-pressed="false" aria-label="Cartoon of Md Badhon Miah. Show the photo."><span class="photo"><img src="assets/badhon-miah.jpg" width="460" height="460" alt=""><img class="cartoon" src="assets/badhon-miah-cartoon.webp" width="460" height="460" alt=""></span><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="76"/><circle class="node" cx="80" cy="4" r="5"/><circle class="node" cx="145.8" cy="118" r="3.5"/><circle class="node" cx="14.2" cy="118" r="3.5"/></svg></button>
     <h1>Md Badhon Miah</h1>
     <p class="role">AI Researcher, University of Würzburg</p>
     <p>I help language models work across languages. In the <a href="https://www.soofi.info">SOOFI</a> project at CAIDAS, I work on post-training open-source European foundation models, with a focus on multilinguality, language expansion and agentic AI.</p>
@@ -84,36 +84,32 @@
   <div>
     <ul>
       <li class="news" id="news-wuerzburg"><p class="when">Nov 2026</p><div><h3><a href="#news-wuerzburg">Joined the University of Würzburg</a></h3><p>Post-training multilingual foundation models in the SOOFI project.</p><img src="assets/news/caidas-cartoon.webp" width="1200" height="704" loading="lazy" alt="Cartoon of Badhon Miah in front of the CAIDAS building"></div><template><div class="pics"><img src="assets/news/caidas-cartoon.webp" width="1200" height="704" loading="lazy" alt="Cartoon of Badhon Miah in front of the CAIDAS building"></div><p>I joined the Chair for Natural Language Processing at CAIDAS as an AI researcher.</p><p>In the SOOFI project I work on post-training sovereign open-source European foundation models. My focus is multilinguality, adding new languages after training, and agentic abilities.</p><div class="chips"><a class="chip" href="https://www.soofi.info">SOOFI website</a><a class="chip" href="#experience">My experience</a></div><p class="when">The picture is a cartoon made from my portrait and a picture of the CAIDAS building. The blazer is drawn.</p></template></li>
-      <li class="news" id="news-ijcars"><p class="when">Nov 2026</p><div><h3><a href="#news-ijcars">Journal paper published in IJCARS</a></h3><p>RadStructAgent: small language models that structure radiology reports as agents.</p></div><template><p>RadStructAgent turns free-text chest X-ray reports into structured ones with small open-source language models. A judge checks each result, and the model revises it.</p><p>The paper was accepted on 13 October 2026 and published online on 6 November 2026. It is open access, and the code is public.</p><div class="chips"><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Read the paper</a><button type="button" class="chip" data-ai="radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div></template></li>
+      <li class="news" id="news-ijcars"><p class="when">Nov 2026</p><div><h3><a href="#news-ijcars">Journal paper published in IJCARS</a></h3><p>RadStructAgent: small language models that structure radiology reports as agents.</p></div><template><p>RadStructAgent turns free-text chest X-ray reports into structured ones with small open-source language models. A judge checks each result, and the model revises it.</p><p>The paper was accepted on 13 October 2026 and published online on 6 November 2026. It is open access, and the code is public.</p><div class="chips"><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Read the paper</a><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div></template></li>
     </ul>
-    <div class="seen" hidden>
-      <p>Hover over a photo, or choose “Cartoon”, and it turns into a comic. “AI view” shows what an open vision model, <a href="https://huggingface.co/facebook/detr-resnet-50">DETR</a>, really finds in it. It is very sure that my award is a book.</p>
-      <div class="chips" role="group" aria-label="How to show the photos"><button type="button" class="chip" data-look="plain" aria-pressed="true">Photo</button><button type="button" class="chip" data-look="cartoon" aria-pressed="false">Cartoon</button><button type="button" class="chip" data-look="boxes" aria-pressed="false">AI view</button></div>
-    </div>
     <div class="photos">
       <article class="news wide" id="news-bvm-talk">
-        <img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026">
+        <div class="swap"><img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026"><img class="cartoon" src="assets/news/bvm-talk-cartoon.webp" width="800" height="600" loading="lazy" alt=""></div>
         <p class="when">Mar 2026</p>
         <h3><a href="#news-bvm-talk">Presented our paper at BVM 2026</a></h3>
         <p>Vision-language models for structured radiology reports, in Lübeck.</p>
-        <template><div class="pics"><img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026"></div><div class="chips"><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-ai="bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>I presented our paper at the German Conference on Medical Image Computing (BVM), held in Lübeck from 15 to 17 March 2026.</p><p>The talk covered how training on structured reports helps vision-language models describe chest X-rays more consistently.</p></template>
+        <template><div class="pics"><img src="assets/news/bvm-talk.jpg" width="800" height="600" loading="lazy" alt="Badhon Miah on stage presenting a slide on structured radiology report generation at BVM 2026"></div><div class="chips"><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>I presented our paper at the German Conference on Medical Image Computing (BVM), held in Lübeck from 15 to 17 March 2026.</p><p>The talk covered how training on structured reports helps vision-language models describe chest X-rays more consistently.</p></template>
       </article>
       <article class="news tall" id="news-award">
-        <img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate">
+        <div class="swap"><img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate"><img class="cartoon" src="assets/news/bvm-award-cartoon.webp" width="480" height="640" loading="lazy" alt=""></div>
         <p class="when">Mar 2026</p>
         <h3><a href="#news-award">Best Paper Prize, 3rd place</a></h3>
         <p>One of the three best contributions at BVM 2026.</p>
-        <template><div class="pics"><img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate"></div><div class="chips"><a class="chip" href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Announcement by FAU</a><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-ai="bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>Our paper received the BVM Best Paper Prize 2026, 3rd place. The prize goes to the three best scientific contributions of the conference and is decided by the BVM award committee.</p><p>Awarded to Md Badhon Miah, Lukas Buess and Andreas Maier.</p></template>
+        <template><div class="pics"><img src="assets/news/bvm-award.jpg" width="480" height="640" loading="lazy" alt="Badhon Miah holding the BVM Best Paper Prize 2026 certificate"></div><div class="chips"><a class="chip" href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Announcement by FAU</a><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Read the paper</a><button type="button" class="chip" data-film="xray-report">Watch video</button></div><p>Our paper received the BVM Best Paper Prize 2026, 3rd place. The prize goes to the three best scientific contributions of the conference and is decided by the BVM award committee.</p><p>Awarded to Md Badhon Miah, Lukas Buess and Andreas Maier.</p></template>
       </article>
       <article class="news tall" id="news-thesis">
-        <img src="assets/news/thesis-talk.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah presenting the master thesis next to a screen with its title slide">
+        <div class="swap"><img src="assets/news/thesis-talk.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah presenting the master thesis next to a screen with its title slide"><img class="cartoon" src="assets/news/thesis-talk-cartoon.webp" width="800" height="1066" loading="lazy" alt=""></div>
         <p class="when">2026</p>
         <h3><a href="#news-thesis">Presented my master thesis</a></h3>
         <p>Federated learning for private chest X-ray reporting. Grade 1.0.</p>
         <template><div class="pics"><img src="assets/news/thesis-talk.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah presenting the master thesis next to a screen with its title slide"><img src="assets/news/thesis-portrait.jpg" width="800" height="1066" loading="lazy" alt="Badhon Miah at a laptop beside the title slide of the master thesis"></div><div class="chips"><a class="chip" href="https://lme.tf.fau.de/">Pattern Recognition Lab</a><a class="chip" href="#education">My education</a></div><p>I presented my master thesis at the Pattern Recognition Lab, FAU Erlangen-Nürnberg: Privacy-Preserving Structured Chest X-Ray Report Generation using Multimodal Large Language Models within a Federated Learning Framework.</p><p>It was supervised by Lukas Buess and Prof. Dr.-Ing. habil. Andreas Maier and graded 1.0.</p></template>
       </article>
       <article class="news wide" id="news-bvm-group">
-        <img src="assets/news/bvm-group.jpg" width="480" height="328" loading="lazy" alt="Group photo of conference participants in front of the BVM banner">
+        <div class="swap"><img src="assets/news/bvm-group.jpg" width="480" height="328" loading="lazy" alt="Group photo of conference participants in front of the BVM banner"><img class="cartoon" src="assets/news/bvm-group-cartoon.webp" width="480" height="328" loading="lazy" alt=""></div>
         <p class="when">Mar 2026</p>
         <h3><a href="#news-bvm-group">Three days at BVM in Lübeck</a></h3>
         <p>With other participants of the conference.</p>
@@ -130,7 +126,7 @@
       <h3><a href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting</a></h3>
       <p class="meta"><b>B. Miah</b>, L. Buess, A. Maier. BVM 2026.</p>
       <p class="meta"><a href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Best Paper Prize, 3rd place</a></p>
-      <div class="chips"><button type="button" class="chip strong" data-ai="bvm" aria-expanded="false" aria-controls="ai-bvm">AI summary</button><button type="button" class="chip" data-film="xray-report">Watch video</button><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Paper</a><button type="button" class="chip" data-cite="bib-bvm">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip strong" data-film="xray-report">Watch video</button><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Paper</a><button type="button" class="chip" data-cite="bib-bvm">Copy citation</button></div>
       <pre class="bib" id="bib-bvm" hidden>@inproceedings{miah2026vision,
   title     = {Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting},
   author    = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
@@ -138,19 +134,12 @@
   year      = {2026},
   doi       = {10.1007/978-3-658-51100-5_15}
 }</pre>
-      <div class="ai" id="ai-bvm" hidden>
-        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
-        <div><p>Free-text chest X-ray reports vary a lot, which makes them hard to learn from. This paper introduces SRRG-Benchmark, which tests how well large language models turn such reports into a fixed structure. It then trains vision-language models on the structured reports and compares them with models trained on free text.</p></div>
-        <div hidden><ul class="dots"><li>MedGemma, clinical accuracy (GREEN): 0.50 with free text, 0.53 with structured reports.</li><li>MedGemma, RadGraph F1: 0.27 with free text, 0.38 with structured reports.</li><li>Qwen3-VL shows similar gains.</li></ul></div>
-        <div hidden><p>Every radiologist writes differently, so reports on similar X-rays can look very different. Here, an AI first sorts each report under fixed headings, such as lungs and airways. A second AI that learns from these tidy reports then writes more accurate ones.</p></div>
-        <p class="note">AI-generated by Claude from the results in my CV, the award announcement and the abstract of the follow-up paper, not from the full text.</p>
-      </div>
     </div></li>
     <li><div><p class="when">2026</p><button type="button" class="thumb" data-film="judge" aria-label="Watch the video about RadStructAgent"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/judge.svg"><img class="art" src="assets/art/judge.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://link.springer.com/article/10.1007/s11548-026-03811-z">RadStructAgent: Agentic Structuring of Free-Text Chest X-ray Reports with Small Language Models</a></h3>
       <p class="meta"><b>M. B. Miah</b>*†, L. Buess†, A. Maier. IJCARS.</p>
       <p class="note">† equal contribution, * corresponding author</p>
-      <div class="chips"><button type="button" class="chip strong" data-ai="radstructagent" aria-expanded="false" aria-controls="ai-radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Paper</a><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a><button type="button" class="chip" data-cite="bib-radstructagent">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip strong" data-film="judge">Watch video</button><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Paper</a><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a><button type="button" class="chip" data-cite="bib-radstructagent">Copy citation</button></div>
       <pre class="bib" id="bib-radstructagent" hidden>@article{miah2026radstructagent,
   title   = {RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models},
   author  = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
@@ -159,18 +148,11 @@
   month   = nov,
   doi     = {10.1007/s11548-026-03811-z}
 }</pre>
-      <div class="ai" id="ai-radstructagent" hidden>
-        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
-        <div><p>The paper first confirms, on 97,000 samples from 10 institutions, that vision-language models learn chest X-ray reporting better from structured reports than from free text. It then presents RadStructAgent, which creates those structured reports with small open-source language models: an orchestrator runs the steps, a judge gives feedback, and the model revises its answer.</p></div>
-        <div hidden><ul class="dots"><li>Report generation with Qwen2.5-VL-3B: GREEN rises from 0.494 to 0.539 with structured training.</li><li>Structuring with Qwen3-4B: GREEN 0.844 to 0.867, RadFAA 0.883 to 0.891.</li><li>Structuring with Qwen3-8B: GREEN 0.863 to 0.881, RadFAA 0.889 to 0.902.</li><li>The structuring step was tested on 1,000 free-text reports.</li></ul></div>
-        <div hidden><p>Small AI models can run offline, which helps keep patient data private. RadStructAgent helps them do better by working in rounds: write a structured report, have it checked, then fix what the check found.</p></div>
-        <p class="note">AI-generated by Claude from the abstract of the paper.</p>
-      </div>
     </div></li>
     <li><div><p class="when">2022</p><button type="button" class="thumb" data-film="fake-news" aria-label="Watch the video about fake news detection"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/fake-news.svg"><img class="art" src="assets/art/fake-news.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">A Comparative Analysis on Fake News Detection Methods</a></h3>
       <p class="meta">A. Saha, K. Tawhid, <b>M. B. Miah</b>, A. A. Somudro, D. Nandi. ICCA 2022, ACM.</p>
-      <div class="chips"><button type="button" class="chip strong" data-ai="fakenews" aria-expanded="false" aria-controls="ai-fakenews">AI summary</button><button type="button" class="chip" data-film="fake-news">Watch video</button><a class="chip" href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">Paper</a><button type="button" class="chip" data-cite="bib-fakenews">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip strong" data-film="fake-news">Watch video</button><a class="chip" href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">Paper</a><button type="button" class="chip" data-cite="bib-fakenews">Copy citation</button></div>
       <pre class="bib" id="bib-fakenews" hidden>@inproceedings{saha2022fakenews,
   title     = {A Comparative Analysis on Fake News Detection Methods},
   author    = {Saha, A. and Tawhid, K. and Miah, M. B. and Somudro, A. A. and Nandi, D.},
@@ -179,13 +161,6 @@
   year      = {2022},
   doi       = {10.1145/3542954.3543010}
 }</pre>
-      <div class="ai" id="ai-fakenews" hidden>
-        <div class="tabs"><button type="button" aria-pressed="true">In short</button><button type="button" aria-pressed="false">Key results</button><button type="button" aria-pressed="false">In simple words</button></div>
-        <div><p>This review explains what fake news is, how it is made and how it affects society. It then groups existing detection methods by set criteria and compares them.</p></div>
-        <div hidden><ul class="dots"><li>A table that compares existing detection methods side by side.</li><li>Suggestions for future work.</li></ul></div>
-        <div hidden><p>Many people believe a story because it is widely shared. The paper looks at the ways researchers try to spot false stories automatically and shows how those ways differ.</p></div>
-        <p class="note">AI-generated by Claude from the abstract of the paper.</p>
-      </div>
     </div></li>
     <li><div><p class="when">In preparation</p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/balance.svg"><img class="art" src="assets/art/balance.gif" width="160" height="120" loading="lazy" alt="A scale with a Bengali letter and an English letter, out of balance"></picture></div><div><h3>Beyond Learned Weights: Cross-Language Performance Gaps in Small Language Models Under Matched Supervision</h3><p>Are some languages really harder for small models, or did pretraining just favour others? We compare models with and without their pretrained weights.</p></div></li>
     <li><div><p class="when">In preparation</p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/bench.svg"><img class="art" src="assets/art/bench.gif" width="160" height="120" loading="lazy" alt="A magnifying glass checking lines between curly brackets"></picture></div><div><h3>StructBench: A Multilingual Benchmark for Evidence-Grounded Structured Extraction and Reasoning</h3><p>Finds the point where models stop being reliable: extracting facts, normalizing them or reasoning about them.</p></div></li>
@@ -246,7 +221,7 @@
       <h3>RadStructAgent</h3>
       <p>Turns free-text chest X-ray reports into structured ones with small open-source models that can run locally. Published in IJCARS.</p>
       <p class="stack">Built with vLLM, Transformers and PyTorch</p>
-      <div class="chips"><button type="button" class="chip" data-ai="radstructagent">AI summary</button><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div>
+      <div class="chips"><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div>
       <ol class="flow">
         <li data-name="Report">Takes a free-text report. Every radiologist has their own style.</li>
         <li data-name="Draft">A small language model writes the first structured version.</li>
@@ -399,7 +374,6 @@
 <script src="js/embeddings.js"></script>
 <script src="js/main.js"></script>
 <script src="js/site.js"></script>
-<script src="js/vision.js"></script>
 <script src="js/agents.js"></script>
 <script src="js/skills.js"></script>
 <script src="js/game.js"></script>
