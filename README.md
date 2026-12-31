@@ -15,7 +15,6 @@ Open `index.html` in a browser, or run `npx serve .` in this folder.
 | News | `index.html`: the text inside each `<template>` is what opens on click; photos are in `assets/news/` |
 | Agentic AI | `index.html`, section `agents`: each `<li>` is one step of the robot |
 | Skills graph | the two lists at the top of `js/skills.js` |
-| Cartoons of the photos | `*-cartoon.webp` next to each photo, shown first; the photo appears on hover |
 | Paper videos | `assets/video/`: MP4 for the site, GIF for sharing; titles and texts are in `js/site.js` |
 | Pictures | `assets/art/`: papers use the GIF, and the SVG when a visitor has animations turned off |
 | Mini-game texts | the lists at the top of `js/game.js` |

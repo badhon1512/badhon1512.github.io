@@ -1,4 +1,4 @@
-// Portrait, news viewer, videos and copy buttons.
+// News viewer, videos and copy buttons.
 {
   const items = [...document.querySelectorAll('.news')];
   const viewer = document.getElementById('viewer');
@@ -68,10 +68,6 @@
   film.addEventListener('close', () => { video.pause(); video.removeAttribute('src'); video.load(); });
   film.addEventListener('click', (e) => { if (e.target === film) film.close(); });
   document.getElementById('film-close').addEventListener('click', () => film.close());
-
-  /* Portrait: a tap or click keeps the photo, hovering is done in the CSS */
-  const portrait = document.querySelector('.orbit');
-  portrait.addEventListener('click', () => portrait.setAttribute('aria-pressed', portrait.getAttribute('aria-pressed') !== 'true'));
 
   document.addEventListener('click', (e) => {
     const b = e.target.closest('button');
