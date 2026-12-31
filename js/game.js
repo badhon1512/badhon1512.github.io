@@ -33,7 +33,7 @@
       g.beginPath();
       g.roundRect(i.x - i.w / 2, i.y - 17, i.w, 34, i.good ? 17 : 6);
       g.fill();
-      g.fillStyle = '#0c2a31';
+      g.fillStyle = '#16181c';
       g.fillText(i.text, i.x, i.y + 1);
     }
     if (!robot.complete) return;
