@@ -37,7 +37,7 @@
     $('s-token').replaceChildren(tokens.map(([token]) => token).join(' '), small(`ID ${tokens.map(([, id]) => id).join(', ')}`));
     [...$('s-values').children].forEach((el, i) => {
       const v = (values[layer][shown].charCodeAt(i) - 106) / 9;
-      el.style.background = v > 0 ? `rgb(255 146 112 / ${0.12 + v * 0.88})` : `rgb(169 195 199 / ${0.12 - v * 0.7})`;
+      el.style.background = v > 0 ? `rgb(255 146 112 / ${0.12 + v * 0.88})` : `rgb(177 181 188 / ${0.12 - v * 0.7})`;
     });
     const [a, b, c] = near[layer][shown].map(([i, s]) => { // <bdi> keeps Arabic words from reordering the numbers
       const el = document.createElement('span'), word = document.createElement('bdi');

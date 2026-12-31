@@ -1,7 +1,7 @@
 // Agentic AI section: a robot walks along the steps of the chosen project.
 // The projects and their steps are written in index.html; a step name that appears twice is visited twice.
 {
-  const run = document.querySelector('.run'), pick = run.querySelector('.pick');
+  const run = document.querySelector('.run'), pick = document.querySelector('.pick');
   const articles = [...run.querySelectorAll('.agent')];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const el = (tag, cls, text = '') => {
@@ -22,7 +22,8 @@
 
   const move = () => {
     const { node, name, text } = steps[at], visited = new Set(steps.slice(0, at).map((s) => s.node));
-    track.style.setProperty('--at', node);
+    track.style.setProperty('--row', node < 3 ? 0 : 1);
+    track.style.setProperty('--col', node < 3 ? node : 5 - node);
     nodes.forEach((b, i) => { b.className = i === node ? 'on' : visited.has(i) ? 'done' : ''; });
     line.replaceChildren(el('b', '', `${name}. `), text);
   };
@@ -55,15 +56,15 @@
       b.addEventListener('click', () => { stop(); at = steps.findIndex((s) => s.node === i); move(); });
       return b;
     });
-    track.style.setProperty('--n', names.length);
     track.replaceChildren(...nodes, bot);
-    articles[n].querySelector('.foot').before(stage);
+    articles[n].prepend(stage);
     at = 0;
     move();
   };
 
   articles.forEach((a, i) => {
     const b = el('button', '', a.querySelector('h3').textContent);
+    b.append(el('small', '', a.querySelector('.tag').textContent));
     b.addEventListener('click', () => { choose(i); play(); });
     pick.append(b);
   });

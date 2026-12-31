@@ -1,18 +1,18 @@
 // Skills graph: which skill was used in which work. Edit these two lists.
 {
-  const SKILLS = ['Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Federated learning', 'Vision-language', 'vLLM', 'Evaluation', 'AI agents', 'LangGraph', 'RAG', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker'];
+  const SKILLS = ['Large language models', 'Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Federated learning', 'Vision-language', 'vLLM', 'Evaluation', 'AI agents', 'LangGraph', 'RAG', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker'];
   const WORK = [
-    ['SOOFI', ['Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Evaluation', 'AI agents']],
-    ['SoundHound AI', ['Multilingual NLP', 'Evaluation', 'AI agents']],
-    ['Penalize Where It Matters', ['Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Evaluation']],
-    ['FedXMRG', ['Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Federated learning', 'Vision-language', 'Evaluation']],
-    ['BVM 2026 paper', ['Fine-tuning', 'Vision-language', 'Evaluation']],
+    ['SOOFI', ['Large language models', 'Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Evaluation', 'AI agents']],
+    ['SoundHound AI', ['Large language models', 'Multilingual NLP', 'Evaluation', 'AI agents']],
+    ['Penalize Where It Matters', ['Large language models', 'Multilingual NLP', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Evaluation']],
+    ['FedXMRG', ['Large language models', 'Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Federated learning', 'Vision-language', 'Evaluation']],
+    ['BVM 2026 paper', ['Large language models', 'Fine-tuning', 'Vision-language', 'Evaluation']],
     ['SideWalkGPT', ['Fine-tuning', 'LoRA and QLoRA', 'PyTorch', 'Vision-language', 'Evaluation', 'FastAPI']],
-    ['RadStructAgent', ['PyTorch', 'Vision-language', 'vLLM', 'Evaluation', 'AI agents']],
-    ['ProductAI', ['Evaluation', 'AI agents', 'LangGraph', 'RAG', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
-    ['Ticket2Patch', ['AI agents', 'LangGraph', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
-    ['ConvoWeave', ['AI agents', 'LangGraph', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
-    ['CareerAgent Pro', ['AI agents', 'LangGraph', 'FastAPI', 'Next.js']],
+    ['RadStructAgent', ['Large language models', 'PyTorch', 'Vision-language', 'vLLM', 'Evaluation', 'AI agents']],
+    ['ProductAI', ['Large language models', 'Evaluation', 'AI agents', 'LangGraph', 'RAG', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
+    ['Ticket2Patch', ['Large language models', 'AI agents', 'LangGraph', 'MCP', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
+    ['ConvoWeave', ['Large language models', 'AI agents', 'LangGraph', 'FastAPI', 'PostgreSQL', 'Next.js', 'Docker']],
+    ['CareerAgent Pro', ['Large language models', 'AI agents', 'LangGraph', 'FastAPI', 'Next.js']],
   ];
 
   const graph = document.getElementById('graph'), web = graph.querySelector('.web'), svg = web.querySelector('svg');
@@ -34,7 +34,7 @@
     return { a, b, path: svg.appendChild(document.createElementNS('http://www.w3.org/2000/svg', 'path')) };
   }));
   const nodes = [...skills, ...work];
-  let chosen = skills[SKILLS.indexOf('AI agents')];
+  let chosen = skills[SKILLS.indexOf('Large language models')];
 
   const show = (n) => {
     graph.classList.add('busy');

@@ -35,20 +35,23 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<header>
+  <a class="name" href="#top">Md Badhon Miah</a>
+  <button class="menu" type="button" aria-controls="menu" aria-expanded="false" hidden>Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#news">News</a>
+    <a href="#publications">Papers</a>
+    <a href="#experience">Experience</a>
+    <a href="#agents">Agents</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 <main id="main">
 
 <div class="hero">
   <div class="lead">
-  <header>
-    <nav aria-label="Main">
-      <a href="#news">News</a>
-      <a href="#publications">Papers</a>
-      <a href="#experience">Experience</a>
-      <a href="#agents">Agents</a>
-      <a href="#projects" class="wide-only">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
   <div class="intro">
     <div class="photo"><img src="assets/badhon-miah.jpg" width="460" height="460" alt="Portrait of Md Badhon Miah"></div>
     <h1>Md Badhon Miah</h1>
@@ -200,10 +203,12 @@
 </section>
 
 <section id="agents">
-  <h2>Agentic AI</h2>
-  <div class="run">
-    <p>Agents that plan their work, pick their own tools and check their own results. Choose one to see how it works.</p>
+  <div class="intro-agents">
+    <h2>Agentic AI</h2>
+    <p>Agents that plan their work, pick their own tools and check their own results. Choose one and watch it go.</p>
     <div class="pick" role="group" aria-label="Choose an agent" hidden></div>
+  </div>
+  <div class="run">
     <article class="agent">
       <h3>Ticket2Patch</h3>
       <p class="tag">From bug ticket to pull request</p>
@@ -326,7 +331,7 @@
     <p class="found" aria-live="polite"></p>
   </figure>
   <ul>
-    <li><p class="when">Research</p><p>Cross-lingual generalization, low-resource NLP, evidence-grounded reasoning, model evaluation and reliability</p></li>
+    <li><p class="when">Research</p><p>Large language models, post-training, cross-lingual generalization, low-resource NLP, evidence-grounded reasoning, model evaluation and reliability</p></li>
     <li><p class="when">Frameworks</p><p>PyTorch, Transformers, LangChain, LangGraph, MCP, vLLM, n8n, FastAPI, MLflow</p></li>
     <li><p class="when">Tools</p><p>Python, C++, JavaScript, Next.js, Git, Linux, Docker, AWS, PostgreSQL</p></li>
     <li><p class="when">Languages</p><p>English (professional proficiency), Bengali (native), German</p></li>
@@ -353,7 +358,7 @@
   <p class="links"><a href="https://github.com/badhon1512">GitHub</a> <a href="https://linkedin.com/in/mdbadhon98">LinkedIn</a> <a href="assets/Md_Badhon_Miah_CV.pdf" target="_blank" rel="noopener">CV</a></p>
   <p class="note">© 2026 Md Badhon Miah</p>
 </footer>
-<svg class="sprite" aria-hidden="true"><symbol id="bot" viewBox="0 0 40 50"><path d="M20 10V5" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="4" r="3" fill="#ff9270"/><path d="M11 38 4 43M29 38l7 5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="5" y="9" width="30" height="22" rx="8" fill="#fff"/><rect x="9" y="14" width="22" height="12" rx="5" fill="#07303a"/><g class="eyes" fill="#ff9270"><circle cx="15.500" cy="20" r="2.500"/><circle cx="24.500" cy="20" r="2.500"/></g><rect x="10" y="33" width="20" height="14" rx="5" fill="#fff"/></symbol></svg>
+<svg class="sprite" aria-hidden="true"><symbol id="bot" viewBox="0 0 40 50"><path d="M20 10V5" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="4" r="3" fill="#ff9270"/><path d="M11 38 4 43M29 38l7 5" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="5" y="9" width="30" height="22" rx="8" fill="#fff"/><rect x="9" y="14" width="22" height="12" rx="5" fill="#1b1d21"/><g class="eyes" fill="#ff9270"><circle cx="15.500" cy="20" r="2.500"/><circle cx="24.500" cy="20" r="2.500"/></g><rect x="10" y="33" width="20" height="14" rx="5" fill="#fff"/></symbol></svg>
 
 <dialog id="viewer" aria-labelledby="viewer-title">
   <div class="bar"><p class="when"></p><button type="button" class="chip" id="share">Copy link</button><button type="button" class="chip" id="close">Close</button></div>
@@ -368,6 +373,7 @@
   <p id="film-text"></p>
 </dialog>
 
+<script src="js/nav.js"></script>
 <script src="js/embeddings.js"></script>
 <script src="js/main.js"></script>
 <script src="js/site.js"></script>
