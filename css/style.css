@@ -140,7 +140,7 @@ li.news img { display: block; width: 100%; height: auto; margin-top: 16px; borde
 .chip:hover { border-color: var(--ink); background: var(--card); text-decoration: none; }
 .chip[aria-expanded=true] { border-color: var(--mark); }
 .sum { max-width: 72ch; margin-top: 14px; padding: 16px 20px; border-radius: 14px; background: var(--card); }
-.sum .dots { margin-top: 8px; }
+.sum p + .dots { margin-top: 8px; }
 .dots li { display: list-item; margin-left: 20px; padding: 3px 0; border: 0; list-style: disc; }
 .bib { margin: 14px 0 0; padding: 14px 16px; overflow-x: auto; border-radius: 14px; background: var(--card); font-size: 14px; line-height: 1.5; }
 dialog { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0 clamp(18px, 4vw, 36px); border: 0; border-radius: 18px; background: var(--bg); color: var(--ink); overflow-y: auto; }

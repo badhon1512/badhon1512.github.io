@@ -1,4 +1,4 @@
-// News viewer, videos, paper summaries and copy buttons.
+// News viewer, videos, summaries and copy buttons.
 {
   const items = [...document.querySelectorAll('.news')];
   const viewer = document.getElementById('viewer');
@@ -77,7 +77,8 @@
     if (b.dataset.summary) {
       const show = b.getAttribute('aria-expanded') !== 'true';
       b.setAttribute('aria-expanded', show);
-      b.textContent = show ? 'Hide summary' : 'Summary';
+      const word = b.dataset.summary.startsWith('job-') ? 'details' : 'summary';
+      b.textContent = show ? `Hide ${word}` : word[0].toUpperCase() + word.slice(1);
       document.getElementById(b.dataset.summary).hidden = !show;
     }
     if (b.dataset.cite) {
