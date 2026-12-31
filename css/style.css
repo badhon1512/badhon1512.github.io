@@ -8,12 +8,12 @@
 /* Colours: change these to restyle the whole site. */
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#ffffff, #0a1518);
-  --ink: light-dark(#0c2a31, #e6f0f0);
-  --soft: light-dark(#51686e, #9db3b7);
-  --line: light-dark(#d5e0e2, #24383d);
-  --link: light-dark(#0a5f6e, #8fd3dd);
-  --card: light-dark(#e2f0f1, #11282e);
+  --bg: light-dark(#ffffff, #07303a);
+  --ink: light-dark(#0c2a31, #f1f6f6);
+  --soft: light-dark(#51686e, #a9c3c7);
+  --line: light-dark(#d5e0e2, #21505c);
+  --link: light-dark(#0a5f6e, #a5dde5);
+  --card: light-dark(#eef5f6, #0d3e4a);
   --deep: #07303a;
   --mark: #ff9270;
 }
@@ -121,8 +121,6 @@ li.news img { display: block; width: 100%; height: auto; margin-top: 16px; borde
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--soft); border-radius: 99px; background: none; color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
 .chip:hover { border-color: var(--ink); background: var(--card); text-decoration: none; }
-.chip.strong { border-color: var(--link); background: var(--link); color: var(--bg); }
-.chip.strong:hover { background: var(--ink); }
 .bib { margin: 14px 0 0; padding: 14px 16px; overflow-x: auto; border-radius: 14px; background: var(--card); font-size: 14px; line-height: 1.5; }
 dialog { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0 clamp(18px, 4vw, 36px); border: 0; border-radius: 18px; background: var(--bg); color: var(--ink); overflow-y: auto; }
 dialog::backdrop { background: #041c23cc; }
@@ -153,45 +151,39 @@ li .thumb .art { margin: 0; }
 #film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; background: var(--deep); }
 #film-text { margin: 14px 0 22px; }
 
-/* Agentic AI: pick an agent, a robot walks through its workflow */
-#agents { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-top: 0; background: var(--deep); color: #fff; }
-#agents h2 { position: static; font-size: clamp(38px, 5vw, 64px); }
-#agents + section { border-top: 0; }
-.intro-agents > p { max-width: 44ch; margin-top: 16px; color: #cfe0e2; }
-.pick { display: grid; gap: 6px; margin: 26px 0 0 -16px; }
-.pick button { padding: 11px 16px; border: 0; border-radius: 12px; background: none; color: #fff; font: inherit; font-size: 20px; line-height: 1.35; font-weight: 700; text-align: left; cursor: pointer; }
-.pick small { display: block; font-size: 15px; font-weight: 400; color: #cfe0e2; }
-.pick button:hover { background: #ffffff14; }
-.pick button[aria-pressed=true] { background: var(--mark); color: #0c2a31; }
-.pick button[aria-pressed=true] small { color: #0c2a31; }
-.agent + .agent { margin-top: 44px; }
+/* Agentic AI: pick an agent, a robot walks along the steps of its workflow */
+.run > p:first-child { max-width: 62ch; }
+.pick { display: flex; flex-wrap: wrap; gap: 0 clamp(18px, 2.4vw, 32px); margin: 18px 0 24px; border-bottom: 1px solid var(--line); }
+.pick button { min-height: 48px; margin-bottom: -1px; padding: 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--soft); font: inherit; font-weight: 600; cursor: pointer; }
+.pick button:hover { color: var(--ink); }
+.pick button[aria-pressed=true] { border-color: var(--mark); color: var(--ink); }
+.agent { padding: clamp(20px, 3vw, 36px); border-radius: 18px; background: var(--card); }
+.agent + .agent { margin-top: 20px; }
 .live .agent { margin-top: 0; }
 .live .agent h3, .live .flow { display: none; }
-.agent p { margin-top: 10px; }
-.agent .stack { color: #cfe0e2; font-size: 15px; }
-#agents .chip { border-color: #ffffff80; color: #fff; }
-#agents .chip:hover { background: #fff; color: var(--deep); }
-#agents .note { margin-top: 22px; color: #a9c3c7; }
+.agent .tag { font-size: clamp(21px, 2vw, 26px); line-height: 1.25; font-weight: 750; letter-spacing: -.015em; }
+.agent .tag + p { max-width: 62ch; margin-top: 8px; }
 .flow { margin: 16px 0 0; padding-left: 22px; }
 .flow li { display: list-item; padding: 2px 0; border: 0; }
-.map { position: relative; height: 312px; }
-.map svg.path { position: absolute; inset: 0; width: 100%; height: 100%; }
-.path path { fill: none; stroke: #ffffff59; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.path .back { stroke-dasharray: 1 9; }
-.map button { position: absolute; width: 110px; margin-left: -55px; margin-top: -24px; padding: 0; border: 0; background: none; color: #cfe0e2; font: inherit; font-size: 15px; line-height: 1.25; font-weight: 600; cursor: pointer; }
-.map button i { display: grid; place-items: center; width: 48px; height: 48px; margin: 0 auto 10px; border: 3px solid #7d9ca2; border-radius: 50%; background: var(--deep); font-style: normal; transition: background .3s, border-color .3s; }
-.map button.done i { border-color: var(--mark); color: var(--mark); }
-.map button.on { color: #fff; }
-.map button.on i { border-color: var(--mark); background: var(--mark); color: transparent; }
-.map button:hover { color: #fff; }
-.map .bot { position: absolute; left: 0; top: 0; width: 60px; height: 75px; margin: -56px 0 0 -30px; pointer-events: none; transition: transform .75s cubic-bezier(.5, 0, .2, 1); }
-.map .bot svg { width: 100%; height: 100%; animation: bob 1.6s ease-in-out infinite; }
-@keyframes bob { 50% { transform: translateY(-4px); } }
+.stage { margin: 34px 0 26px; --rail: light-dark(#b9cace, #3f6b76); }
+.track { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+.track::before, .track::after { content: ""; position: absolute; top: 21px; left: calc(50% / var(--n)); width: calc(100% - 100% / var(--n)); height: 2px; background: var(--rail); }
+.track::after { width: calc((100% - 100% / var(--n)) * var(--at) / (var(--n) - 1)); background: var(--mark); transition: width .7s cubic-bezier(.5, 0, .2, 1); }
+.track button { z-index: 1; display: grid; justify-items: center; align-content: start; gap: 19px; min-height: 44px; padding: 5px 0 0; border: 0; background: none; color: var(--soft); font: inherit; font-size: 15px; line-height: 1.25; font-weight: 600; cursor: pointer; }
+.track i { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid var(--rail); border-radius: 50%; background: var(--card); font-size: 14px; font-style: normal; transition: background .3s, border-color .3s; }
+.track .done i { border-color: var(--mark); background: var(--mark); color: #0c2a31; }
+.track .on, .track button:hover { color: var(--ink); }
+.track .bot { position: absolute; z-index: 2; top: -6px; left: calc((var(--at) + .5) * 100% / var(--n)); width: 56px; height: 56px; margin-left: -28px; overflow: hidden; border: 3px solid var(--mark); border-radius: 50%; background: var(--deep); pointer-events: none; transition: left .7s cubic-bezier(.5, 0, .2, 1); }
+.track .bot svg { position: absolute; left: 6px; top: 5px; width: 38px; height: 47.500px; }
 .eyes { animation: blink 4s infinite; transform-origin: 20px 20px; }
 @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
-.says { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 92px; margin-bottom: 24px; padding: 14px 16px 14px 22px; border-radius: 14px; background: #ffffff14; }
-.says p { font-size: 19px; line-height: 1.4; font-weight: 600; }
-.says .chip { flex: none; }
+.says { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; min-height: 28px; margin-top: 22px; }
+.says button { flex: none; min-height: 44px; margin-block: -10px; padding: 0; border: 0; background: none; color: var(--link); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: .22em; cursor: pointer; }
+.agent .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.foot .stack { color: var(--soft); font-size: 15px; }
+.foot .chips { margin: 0; }
+.foot .chip:hover { background: var(--bg); }
+.run > .note { margin-top: 14px; }
 .sprite { position: absolute; width: 0; height: 0; }
 
 /* Projects */
@@ -219,7 +211,7 @@ li .thumb .art { margin: 0; }
 
 /* Mini-game */
 .game > p:first-child { max-width: 62ch; }
-.arena { position: relative; height: 400px; margin-top: 20px; overflow: hidden; border-radius: 14px; background: var(--deep); }
+.arena { position: relative; border: 1px solid light-dark(transparent, var(--line)); height: 400px; margin-top: 20px; overflow: hidden; border-radius: 14px; background: var(--deep); }
 .arena canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
 .over { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; background: #07303acc; color: #fff; text-align: center; }
 .over p { max-width: 24ch; font-size: 26px; line-height: 1.25; font-weight: 750; }
@@ -248,11 +240,8 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .intro { padding-block: 24px 48px; }
   .space { padding: 0 var(--gutter) 32px; }
   .field { min-height: 460px; }
-  section, #agents { grid-template-columns: minmax(0, 1fr); }
+  section { grid-template-columns: minmax(0, 1fr); }
   section h2 { position: static; }
-  .pick { display: flex; flex-wrap: wrap; gap: 8px; margin-left: 0; }
-  .pick button { min-height: 44px; padding: 8px 14px; border: 1px solid #ffffff80; border-radius: 99px; font-size: 15px; }
-  .pick small { display: none; }
 }
 @media (max-width: 600px) {
   body { font-size: 16px; }
@@ -272,21 +261,20 @@ footer .note { margin-top: 48px; color: #a9c3c7; }
   .cards article > * { grid-column: 2; }
   .cards article > .art { grid-column: 1; grid-row: 1 / span 3; }
   .cards h3 { margin-top: 0; }
-  .map button { font-size: 14px; }
-  .says { flex-direction: column; align-items: flex-start; min-height: 168px; padding: 16px 18px; }
-  .says .chip { margin-top: auto; }
+  .pick { margin-top: 10px; }
+  .track button { font-size: 0; } /* the name of the current step is in the text below */
+  .says { min-height: 104px; }
   .col button { min-height: 42px; padding: 3px 7px; font-size: 13.5px; }
   .col:last-child { max-width: 37%; }
   .found { min-height: 84px; }
 }
 @media (max-width: 374px) {
   .wide-only { display: none !important; }
-  .map button { width: 92px; margin-left: -46px; }
   .col { max-width: 42%; }
 }
 @media (max-width: 340px) {
   .col button { font-size: 12.5px; }
   .mail { font-size: 20px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .map .bot { transition: none; } .art, .map .bot svg, .eyes { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, h3 a, .track .bot, .track::after { transition: none; } .art, .eyes { animation: none !important; } }
 @media print { header, .actions, .space { display: none; } .hero { display: block; min-height: 0; } .hero, .lead a, .intro p, .intro .role { background: none; color: #000; } }

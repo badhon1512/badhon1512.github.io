@@ -126,7 +126,7 @@
       <h3><a href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting</a></h3>
       <p class="meta"><b>B. Miah</b>, L. Buess, A. Maier. BVM 2026.</p>
       <p class="meta"><a href="https://lme.tf.fau.de/news/bvm-best-paper-prize-2026-3rd-place-awarded-to-md-badhon-miah-and-co-authors/">Best Paper Prize, 3rd place</a></p>
-      <div class="chips"><button type="button" class="chip strong" data-film="xray-report">Watch video</button><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Paper</a><button type="button" class="chip" data-cite="bib-bvm">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip" data-film="xray-report">Watch video</button><a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-658-51100-5_15">Paper</a><button type="button" class="chip" data-cite="bib-bvm">Copy citation</button></div>
       <pre class="bib" id="bib-bvm" hidden>@inproceedings{miah2026vision,
   title     = {Vision-Language Models for Structured Report Generation in Radiology: Towards Consistent and Reliable Chest X-ray Reporting},
   author    = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
@@ -139,7 +139,7 @@
       <h3><a href="https://link.springer.com/article/10.1007/s11548-026-03811-z">RadStructAgent: Agentic Structuring of Free-Text Chest X-ray Reports with Small Language Models</a></h3>
       <p class="meta"><b>M. B. Miah</b>*†, L. Buess†, A. Maier. IJCARS.</p>
       <p class="note">† equal contribution, * corresponding author</p>
-      <div class="chips"><button type="button" class="chip strong" data-film="judge">Watch video</button><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Paper</a><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a><button type="button" class="chip" data-cite="bib-radstructagent">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://link.springer.com/article/10.1007/s11548-026-03811-z">Paper</a><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a><button type="button" class="chip" data-cite="bib-radstructagent">Copy citation</button></div>
       <pre class="bib" id="bib-radstructagent" hidden>@article{miah2026radstructagent,
   title   = {RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models},
   author  = {Miah, Md Badhon and Buess, Lukas and Maier, Andreas},
@@ -152,7 +152,7 @@
     <li><div><p class="when">2022</p><button type="button" class="thumb" data-film="fake-news" aria-label="Watch the video about fake news detection"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art/fake-news.svg"><img class="art" src="assets/art/fake-news.gif" width="160" height="120" loading="lazy" alt=""></picture></button></div><div>
       <h3><a href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">A Comparative Analysis on Fake News Detection Methods</a></h3>
       <p class="meta">A. Saha, K. Tawhid, <b>M. B. Miah</b>, A. A. Somudro, D. Nandi. ICCA 2022, ACM.</p>
-      <div class="chips"><button type="button" class="chip strong" data-film="fake-news">Watch video</button><a class="chip" href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">Paper</a><button type="button" class="chip" data-cite="bib-fakenews">Copy citation</button></div>
+      <div class="chips"><button type="button" class="chip" data-film="fake-news">Watch video</button><a class="chip" href="https://dl.acm.org/doi/abs/10.1145/3542954.3543010">Paper</a><button type="button" class="chip" data-cite="bib-fakenews">Copy citation</button></div>
       <pre class="bib" id="bib-fakenews" hidden>@inproceedings{saha2022fakenews,
   title     = {A Comparative Analysis on Fake News Detection Methods},
   author    = {Saha, A. and Tawhid, K. and Miah, M. B. and Somudro, A. A. and Nandi, D.},
@@ -200,18 +200,14 @@
 </section>
 
 <section id="agents">
-  <div class="intro-agents">
-    <h2>Agentic AI</h2>
-    <p>This is the cool part. These agents plan their work, pick their own tools and check their own results. Choose one and watch it go.</p>
-    <div class="pick" role="group" aria-label="Choose an agent"></div>
-  </div>
+  <h2>Agentic AI</h2>
   <div class="run">
-    <div class="stage" hidden></div>
-    <article class="agent" data-tag="From bug ticket to pull request">
+    <p>Agents that plan their work, pick their own tools and check their own results. Choose one to see how it works.</p>
+    <div class="pick" role="group" aria-label="Choose an agent" hidden></div>
+    <article class="agent">
       <h3>Ticket2Patch</h3>
+      <p class="tag">From bug ticket to pull request</p>
       <p>Investigates a Jira issue, finds the root cause, writes the fix in an isolated copy of the code and opens a draft pull request.</p>
-      <p class="stack">Built with LangGraph, MCP, FastAPI, PostgreSQL and Next.js</p>
-      <div class="chips"><a class="chip" href="https://github.com/badhon1512/ticket2patch">Code</a></div>
       <ol class="flow">
         <li data-name="Ticket">Reads the Jira ticket. “It’s broken” counts as a description.</li>
         <li data-name="Investigate">Searches the code and GitHub for evidence.</li>
@@ -220,12 +216,12 @@
         <li data-name="Guard">Checks that the diff contains exactly the files it meant to change.</li>
         <li data-name="Draft PR">Opens a draft pull request. It is not allowed to merge its own work.</li>
       </ol>
+      <div class="foot"><p class="stack">Built with LangGraph, MCP, FastAPI, PostgreSQL and Next.js</p><div class="chips"><a class="chip" href="https://github.com/badhon1512/ticket2patch">Code</a></div></div>
     </article>
-    <article class="agent" data-tag="Data analyst and support team">
+    <article class="agent">
       <h3>ProductAI</h3>
+      <p class="tag">Data analyst and support team</p>
       <p>Answers business questions from a shop’s database and documents, with charts and reports. You can host it yourself.</p>
-      <p class="stack">Built with LangGraph, MCP, RAG, FastAPI, PostgreSQL and Next.js</p>
-      <div class="chips"><a class="chip" href="https://product-ai.up.railway.app/">Live demo</a><a class="chip" href="https://github.com/badhon1512/DevAnalystAgent">Code</a></div>
       <ol class="flow">
         <li data-name="Question">“Which products will run out soon?”</li>
         <li data-name="Guardrail">Checks the request before anything else happens.</li>
@@ -234,12 +230,12 @@
         <li data-name="Python">Runs its own analysis code in a sandbox, where mistakes stay small.</li>
         <li data-name="Report">Returns a chart and a report, with the data behind them.</li>
       </ol>
+      <div class="foot"><p class="stack">Built with LangGraph, MCP, RAG, FastAPI, PostgreSQL and Next.js</p><div class="chips"><a class="chip" href="https://product-ai.up.railway.app/">Live demo</a><a class="chip" href="https://github.com/badhon1512/DevAnalystAgent">Code</a></div></div>
     </article>
-    <article class="agent" data-tag="Meetings that remember themselves">
+    <article class="agent">
       <h3>ConvoWeave</h3>
+      <p class="tag">Meetings that remember themselves</p>
       <p>Turns a recorded or live conversation into a transcript with speakers, a summary, action items and answers that cite their source.</p>
-      <p class="stack">Built with LangGraph, FastAPI, PostgreSQL and Next.js</p>
-      <div class="chips"><a class="chip" href="https://github.com/badhon1512/ConvoWeave">Code</a></div>
       <ol class="flow">
         <li data-name="Audio">Records a live conversation or takes an uploaded file.</li>
         <li data-name="Speakers">Works out who said what, and when. Awkward, but useful.</li>
@@ -247,12 +243,12 @@
         <li data-name="Check">Makes sure every citation points to a real moment in the transcript.</li>
         <li data-name="Answers">Answers questions and shows where it was said.</li>
       </ol>
+      <div class="foot"><p class="stack">Built with LangGraph, FastAPI, PostgreSQL and Next.js</p><div class="chips"><a class="chip" href="https://github.com/badhon1512/ConvoWeave">Code</a></div></div>
     </article>
-    <article class="agent" data-tag="Tidy radiology reports">
+    <article class="agent">
       <h3>RadStructAgent</h3>
+      <p class="tag">Tidy radiology reports</p>
       <p>Turns free-text chest X-ray reports into structured ones with small open-source models that can run locally. Published in IJCARS.</p>
-      <p class="stack">Built with vLLM, Transformers and PyTorch</p>
-      <div class="chips"><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div>
       <ol class="flow">
         <li data-name="Report">Takes a free-text report. Every radiologist has their own style.</li>
         <li data-name="Draft">A small language model writes the first structured version.</li>
@@ -262,12 +258,12 @@
         <li data-name="Facts judge">Checks again. Judges are like that.</li>
         <li data-name="Final">Keeps the best version and stops.</li>
       </ol>
+      <div class="foot"><p class="stack">Built with vLLM, Transformers and PyTorch</p><div class="chips"><button type="button" class="chip" data-film="judge">Watch video</button><a class="chip" href="https://github.com/badhon1512/RadStructAgent">Code</a></div></div>
     </article>
-    <article class="agent" data-tag="Job hunting, but delegated">
+    <article class="agent">
       <h3>CareerAgent Pro</h3>
+      <p class="tag">Job hunting, but delegated</p>
       <p>Searches job boards, scores each posting against your CV and drafts a cover letter.</p>
-      <p class="stack">Built with LangGraph, Playwright, FastAPI and Next.js</p>
-      <div class="chips"><a class="chip" href="https://github.com/badhon1512/CareerAgent-Pro">Code</a></div>
       <ol class="flow">
         <li data-name="CV">Reads your CV and the job you are looking for.</li>
         <li data-name="Job search">Asks the job search services first.</li>
@@ -275,8 +271,9 @@
         <li data-name="Score">Scores each job from 0 to 10 and lists what is missing. Ouch.</li>
         <li data-name="Letter">Drafts a cover letter using only facts from the CV.</li>
       </ol>
+      <div class="foot"><p class="stack">Built with LangGraph, Playwright, FastAPI and Next.js</p><div class="chips"><a class="chip" href="https://github.com/badhon1512/CareerAgent-Pro">Code</a></div></div>
     </article>
-    <p class="note">A simplified replay of each workflow, not a live run. The jokes are not in the code.</p>
+    <p class="note">A simplified replay of each workflow, not a live run.</p>
   </div>
 </section>
 
