@@ -1,4 +1,4 @@
-// News viewer, videos and copy buttons.
+// News viewer, videos, paper summaries and copy buttons.
 {
   const items = [...document.querySelectorAll('.news')];
   const viewer = document.getElementById('viewer');
@@ -74,6 +74,12 @@
     if (!b) return;
     if (b.dataset.news) open(items.findIndex((item) => item.id === `news-${b.dataset.news}`));
     if (b.dataset.film) watch(b.dataset.film);
+    if (b.dataset.summary) {
+      const show = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', show);
+      b.textContent = show ? 'Hide summary' : 'Summary';
+      document.getElementById(b.dataset.summary).hidden = !show;
+    }
     if (b.dataset.cite) {
       const bib = document.getElementById(b.dataset.cite);
       copy(bib.textContent, b, () => { bib.hidden = false; });
